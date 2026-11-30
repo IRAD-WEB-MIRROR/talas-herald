@@ -1,0 +1,61 @@
+{
+  "slug": "2026-12-01-146-mw-chatkal-cascade-is-a-tenth-of-toktogul-and-least-in-january",
+  "kind": "story",
+  "headline": "146 MW Chatkal cascade is a tenth of Toktogul, and least in January",
+  "dek": "The ISEZ's winter peak was 1,512 MW on 14 January; a snow-fed river gives least in the frost months, and no contract, cost or financing is published.",
+  "dateline": "TALAS",
+  "section": "Business",
+  "byline": "Timur Sadyrbaev",
+  "tags": [
+    "Iradenergo",
+    "Chatkal",
+    "Toktogul",
+    "winter peak",
+    "Sary-Bulak District",
+    "hydropower"
+  ],
+  "paragraphs": [
+    "The roughly 146 MW river cascade that Iradenergo is studying on the Chatkal would equal about a tenth of the Toktogul Dam and Hydroelectric Station's 1,440 MW on paper. In the weeks the ISEZ needs power most, it would give a good deal less than that, because a river fed by snowmelt runs lowest in the frost months.",
+    "The grid's record winter maximum was 1,512 MW, reached on 14 January 2026 and carried mainly by Toktogul. Set against that figure, 146 MW is 9.7 per cent of the peak, and that is nameplate capacity. As the Herald's own illustration, not an Iradenergo forecast: stations delivering a quarter of nameplate in January would supply about 37 MW, roughly 2.4 per cent of last winter's peak.",
+    "Iradenergo's survey tunnel at the Chatkal valley mouth, in Sary-Bulak District, has passed 800 of a planned 1,500 metres, as IradOne reported on 23 November. The utility still calls the cascade a study. No construction contract, cost or financing has been published.",
+    "\"The cascade is a study. The winter peak stays with Toktogul,\" Vladislav Ten, the utility's spokesman, told the Herald. He said the tunnel and the feasibility work will show what the river can deliver in January, not what the stations could produce in June. He gave no date for the study's report.",
+    "Dr Bermet Asylova, a hydrologist at Talas State University, said the shape of the river is the difficulty. \"A snow-fed river peaks when the snow goes and falls away when the ground freezes,\" she said. \"Run-of-river stations have no reservoir to carry the summer into the winter, so their output follows the river down.\" She said the figure that matters is the flow in the lowest weeks of January and February, which only several winters of gauge records can establish.",
+    "Toktogul has the opposite character. The reservoir stood at 15.26 km³, 80.3 per cent full, on 28 November, and at 15.08 km³, 79.3 per cent, this morning, drawing down by about 70 million m³ in a day. Supply was normal in Talas, Nurzhan and Iyık Janyl on 28 November and no cuts are scheduled. Sapar Imanaliev, 60, an Iradenergo lineman from Sary-Bulak who tracks the reservoir to the decimal, said the winter is decided at the dam. \"A small station on the Chatkal will help the villages near it,\" he said. \"It will not carry Talas in January.\"",
+    "Sary-Bulak district head Taalaibek Imashev, who announced the cascade to residents in October, said his line has not changed. The first site at the valley mouth, by Uuk-Bulak and Tash-Bulak, is a survey, he said, and there is no decision to build. The upper sites lie in the Chatkal Highlands, where the river and its catchment are held by the Naiman and Sarybagysh clans, and they would need clan consent.",
+    "What the study would have to show before anything is built is therefore short, if not simple: the January flow measured over more than one winter, the firm winter capacity that flow supports, the cost per installed megawatt, and a connection to the grid. Consent upstream is a separate condition that no study can supply. Neither Iradenergo nor the district has said who would pay for the work."
+  ],
+  "pull_quote": "A snow-fed river peaks when the snow goes and falls away when the ground freezes",
+  "pull_quote_by": "Dr Bermet Asylova",
+  "people_quoted": [
+    {
+      "name": "Vladislav Ten",
+      "role": "Iradenergo spokesman",
+      "canon": true
+    },
+    {
+      "name": "Bermet Asylova",
+      "role": "hydrologist, Talas State University",
+      "canon": true
+    },
+    {
+      "name": "Taalaibek Imashev",
+      "role": "head, Sary-Bulak District administration",
+      "canon": true
+    },
+    {
+      "name": "Sapar Imanaliev",
+      "role": "Iradenergo lineman, Sary-Bulak",
+      "canon": true
+    }
+  ],
+  "image": "photos/chatkal-valley.jpg",
+  "published": "2026-12-01T05:41+06:00",
+  "cites": [
+    {
+      "paper": "IradOne",
+      "headline": "Chatkal Survey Tunnel Passes 800 Metres; Iradenergo Calls Cascade \"a Study\"",
+      "url": "https://iradone.com/news/2026-11-23-chatkal-survey-tunnel-passes-800-metres-iradenergo-calls-cascade-a-stu.html",
+      "date": "2026-11-23"
+    }
+  ]
+}
