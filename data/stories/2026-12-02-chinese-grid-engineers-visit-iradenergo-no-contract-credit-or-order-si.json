@@ -1,0 +1,53 @@
+{
+  "slug": "2026-12-02-chinese-grid-engineers-visit-iradenergo-no-contract-credit-or-order-si",
+  "kind": "story",
+  "headline": "Chinese grid engineers visit Iradenergo; no contract, credit or order signed",
+  "dek": "The Friday talks covered Toktogul dispatch software and export-line relays; who would pay for any equipment was not on the agenda, and the 2027 Naryn renewal is the limit on what it could be used for.",
+  "dateline": "TALAS",
+  "section": "Business",
+  "byline": "Timur Sadyrbaev",
+  "tags": [
+    "Iradenergo",
+    "Toktogul",
+    "China",
+    "Department of Energy",
+    "Naryn Protocol",
+    "dispatch"
+  ],
+  "paragraphs": [
+    "A delegation of Chinese grid engineers and equipment specialists spent Friday 27 November at Iradenergo's head office on Energetikov Street in Talas, meeting company dispatch and network staff and officials of the Department of Energy. The visit was arranged through the liaison office in Talas of the China Council for the Promotion of International Trade. Both sides say nothing was signed.",
+    "According to the company and the department, the day covered three subjects: dispatch software for the National Dispatch Centre at the Toktogul switchyard by Kara-Köl, protection relays and metering on the export lines, and how the grid is run at the winter peak. Iradenergo's own figure for the peak is 1,512 MW, reached on 14 January this year, against the 1,440 MW installed at Toktogul itself. Evening peak hours run from 18:00 to 22:00.",
+    "Energy Director Sofya Kuznetsova, whose department holds the state's Iradenergo shares, described the meeting as \"a technical exchange, not a negotiation\". Iradenergo spokesman Vladislav Ten said that \"no contract, credit or equipment order was discussed or signed\". He did not say how many visitors attended or which Chinese firms they represented, and General Director Toktosun Baitikov, whose company hosted the day, was not quoted in the statement.",
+    "Power sales to China were not raised. The ISEZ has no frontier with China, and its electricity goes to the Uzbek and Kazakh grid operators under contracts that are settled on the dispatch schedule and paid in dollars into escrow at Talasbank. Any Chinese interest is therefore in equipment and software, not in a new customer.",
+    "That leaves the question the Herald put to the company: who would pay. Mr Ten said financing had not been discussed and that Iradenergo had no statement on it. The question is not abstract. Attelkom's international gateway equipment, which went live in June, was bought with Chinese export credit, and its terms have not been published. The Toktogul generators were re-controlled by General Electric in 1997–2003 under territorial-era grants, and the dispatch systems around them date from the same period. The 2027 budget draft is before the Mejlis, but only a summary of the ISEZ budget is ever published, and it does not itemise Iradenergo's capital plans.",
+    "Prof. Raisa Akmatova, an economist at Talas State University, said a technical visit costs nothing but the next step would. \"Relays and dispatch software are not expensive beside a dam,\" she said. \"The question is whether they come on a credit line, what it is secured against, and whether the Mejlis sees it before the money moves.\" She added that equipment compatible with Chinese standards would tie spares and servicing to one supplier for years.",
+    "The harder limit is the water. Toktogul's releases are set by the Naryn Water and Power Protocol, administered by a joint ISEZ–clan technical commission under UN supervision, with Uzbek, Kazakh and Kyrgyz observers. The protocol was renewed in 2022 and expires in 2027, and the clans must again consent to the five-year release schedule. Better software could manage a given release more precisely, but it cannot enlarge it. The reservoir stood at 79.1% of 19 cubic kilometres on Wednesday and was drawing down by 54 million cubic metres a day.",
+    "Asked whether the exchange would be followed by a second round, Ms Kuznetsova's department referred the Herald to Iradenergo, which said no date had been set. The department has not said whether the meeting will be reported to the Mejlis committee that reviews the energy budget."
+  ],
+  "pull_quote": "a technical exchange, not a negotiation",
+  "pull_quote_by": "Sofya Kuznetsova, Director of Energy",
+  "people_quoted": [
+    {
+      "name": "Sofya Kuznetsova",
+      "role": "Director of Energy",
+      "canon": true
+    },
+    {
+      "name": "Vladislav Ten",
+      "role": "Iradenergo spokesman",
+      "canon": true
+    },
+    {
+      "name": "Toktosun Baitikov",
+      "role": "General Director, Iradenergo",
+      "canon": true
+    },
+    {
+      "name": "Raisa Akmatova",
+      "role": "Professor of economics, Talas State University",
+      "canon": true
+    }
+  ],
+  "image": "photos/iradenergo-office.jpg",
+  "published": "2026-12-02T05:41+06:00"
+}

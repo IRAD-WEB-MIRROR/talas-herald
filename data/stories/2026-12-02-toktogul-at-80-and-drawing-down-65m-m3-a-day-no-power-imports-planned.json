@@ -1,0 +1,56 @@
+{
+  "slug": "2026-12-02-toktogul-at-80-and-drawing-down-65m-m3-a-day-no-power-imports-planned",
+  "kind": "story",
+  "headline": "Toktogul at 80% and drawing down 65m m³ a day; no power imports planned",
+  "dek": "Iradenergo says exports to Uzbekistan and Kazakhstan continue on contract, but the 2009 revenue annex remains unpublished and the Chatkal cascade has no cost or financing.",
+  "dateline": "TALAS",
+  "section": "Business",
+  "byline": "Olga Fedorenko",
+  "tags": [
+    "Iradenergo",
+    "Toktogul",
+    "winter peak",
+    "Naryn Protocol",
+    "electricity exports"
+  ],
+  "paragraphs": [
+    "The Toktogul reservoir held 15.19 cubic kilometres of its 19, or 80.0 per cent, on Sunday 29 November and was drawing down by 65 million cubic metres in a day, according to figures Iradenergo gave with its winter balance. The state utility says it will cover the zone's winter demand without buying power from abroad and will keep exporting to Uzbekistan and Kazakhstan on the contract schedule.",
+    "Iradenergo spokesman Vladislav Ten said the Naryn cascade, with the last Uch-Kurgan unit back on the grid, can meet the ISEZ peak. The unit's return was reported by IradOne on 25 November. The record winter maximum is 1,512 MW, set on 14 January 2026. \"We have no plan to buy electricity from outside this winter,\" Mr Ten said.",
+    "The arithmetic explains why the cascade matters. Toktogul's own installed capacity is 1,440 MW, so the record peak was higher than the dam alone could deliver. The balance came from the downstream stations at Kurpsai, Tash-Kömür, Shamaldy-Sai and Uch-Kurgan, and Iradenergo did not publish station-by-station output for the winter. Evening demand is heaviest between 18:00 and 22:00, when heating and lighting overlap.",
+    "The drawdown figure can be set against the reservoir. The Herald's own calculation is that 65 million cubic metres a day is about 0.34 per cent of full storage. If that pace held for 100 days, the lake would lose roughly 6.5 cubic kilometres and stand near 46 per cent. The daily rate rises and falls with load and the weather, and the day's reading on 2 December was a little slower: 15.02 cubic kilometres, 79.1 per cent, down 54 million cubic metres.",
+    "Mr Ten was asked about new frontier lines and the proposed 146 MW Chatkal river cascade. Any new line, he said, would need the agreement of the neighbouring grid operators, and the Chatkal sites remain \"a study\". No construction contract, cost or financing for Chatkal has been published. The Herald has noted that 146 MW is about a tenth of Toktogul's output. Iradenergo also did not say how much the existing export lines can carry in winter.",
+    "Dr Bermet Asylova, a hydrologist at Talas State University, said the pace has a limit that is not technical. \"The drawdown has to fit the Naryn schedule, and that schedule is reviewed by the clans and the neighbours' observers in 2027,\" she said. Under the Naryn Water and Power Protocol, renewed in 2022, a joint commission balances winter generation against summer irrigation, and the clans must consent to each five-year schedule.",
+    "Export income is also a budget matter. Payments from Uzbek and Kazakh grid operators go in dollars into Talasbank escrow. The ISEZ's share of Toktogul export income is about 12 per cent of 2026 budget revenue, roughly 3.9 billion som on the planned 32.4 billion. The clans' guaranteed minimum share under the 2009 corridor protocol is set in an annex that has never been published, and Mr Ten's statement did not mention it.",
+    "For households the question is more immediate. Mairam Ergeshova, 62, who sells dry goods at the Talas bazaar, said she cares less about the reservoir than the bill. \"I only ask that the lights stay on at the stall,\" she said. \"Before, we worried about the water. Now we worry about the tariff.\" The household tariff is 0.32 som a kilowatt-hour, and no scheduled cuts are listed for Talas, Nurzhan or Iyık Janyl.",
+    "Iradenergo will publish its daily storage figures through the winter. The next test is spring, when the reservoir level will show how much of the drawdown the cascade needed, and the 2027 Naryn Protocol review will follow."
+  ],
+  "pull_quote": "We have no plan to buy electricity from outside this winter",
+  "pull_quote_by": "Vladislav Ten",
+  "people_quoted": [
+    {
+      "name": "Vladislav Ten",
+      "role": "Spokesman, Iradenergo",
+      "canon": true
+    },
+    {
+      "name": "Bermet Asylova",
+      "role": "Hydrologist, Talas State University",
+      "canon": true
+    },
+    {
+      "name": "Mairam Ergeshova",
+      "role": "Dry-goods trader, Talas bazaar",
+      "canon": true
+    }
+  ],
+  "image": "photos/toktogul-dam.jpg",
+  "published": "2026-12-02T05:32+06:00",
+  "cites": [
+    {
+      "paper": "IradOne",
+      "headline": "Last Uch-Kurgan Unit Back on Grid Ahead of Schedule as Winter Peak Nears",
+      "url": "https://iradone.com/news/2026-11-25-last-uch-kurgan-unit-back-on-grid-ahead-of-schedule-as-winter-peak-nea.html",
+      "date": "2026-11-25"
+    }
+  ]
+}
