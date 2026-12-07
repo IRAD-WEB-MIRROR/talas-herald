@@ -1,0 +1,61 @@
+{
+  "slug": "2026-12-08-talas-women-s-shelter-has-four-entrance-steps-no-ramp-and-a-voice-only",
+  "kind": "story",
+  "headline": "Talas women's shelter has four entrance steps, no ramp and a voice-only hotline",
+  "dek": "The Legal Defense Guild's accessibility check finds the 2021 ramps directive stops at public buildings, and the Labour Ministry publishes no count of women affected.",
+  "dateline": "TALAS",
+  "section": "News",
+  "byline": "Erkin Bolot uulu",
+  "tags": [
+    "Legal Defense Guild",
+    "Baspana",
+    "accessibility",
+    "disability",
+    "domestic violence",
+    "Talas"
+  ],
+  "paragraphs": [
+    "Baspana, the Talas shelter for women and children fleeing violence, has four steps at its entrance, no ramp and no room in which a wheelchair user can turn, according to an accessibility check published by the Legal Defense Guild on 6 December. Its hotline accepts voice calls only: there is no text option and no Iradi Sign Language line.",
+    "The Guild's monitors visited Talas services for women escaping violence in November. Baspana, founded in 2014 by Kunduz Yusupova, has 30 places and is paid for by the Sisters of the Cross and private donors, not by the city administration. The Guild reports that the Talas District Court registry and the city police family-violence desk fared little better on ramps and interpreters, though it rates the shelter's entrance as the clearest single barrier.",
+    "The check follows a Sunday report by IradOne that courts heard 312 domestic-violence cases in 2025, up 21% on a year earlier. More cases reaching court, the Guild argues, means more women who need to reach a door, a registry window or a telephone line, and some of them are deaf or use wheelchairs.",
+    "\"A woman who cannot climb four steps, or cannot hear a phone, is told in effect to find help somewhere else,\" said Gulnara Sadyk, the Guild lawyer who presented the findings. The Guild asks the Ministry of Justice, which registers charities, and the Ministry of Labour and Social Protection to agree a joint accessibility plan before spring 2027.",
+    "Ms Yusupova did not dispute the findings. The shelter is housed in an old building in Köhne Diz, she said, and was never designed for wheelchairs; its address is not published, as with most shelters. A woman who cannot manage the steps is not turned away, she said, but placed with relatives or in a hospital ward until a bed can be found. \"It is not what we want for anyone, and it is the best we have,\" she said.",
+    "The shelter falls outside the 2021 directive on ramps, which covers public buildings and not private charities. Ulukbek Erkin uulu, the wheelchair-using campaigner who won the directive after three years on the steps of the Mejlis, which then had no ramp, said its limits were known when it was written. \"A directive that stops at the door of a charity leaves the women it was meant for outside,\" he said. He called for the shelter's donors to be asked to pay for a ramp, rather than the shelter alone.",
+    "The Ministry of Labour and Social Protection, headed by Aikerim Kalbaeva, said it does not publish a count of adult women with disabilities who have sought help from shelters. The Guild says that without a figure nobody can size a plan or say what it would cost. The Ministry of Justice had not replied to questions by the time of going to press, and the city police press office was also asked for comment on the family-violence desk's access.",
+    "No cost for a ramp, an adapted room or a text and sign-language service has been published by the Guild, the shelter or either ministry. The Guild says it will return to the three sites after spring to see whether a plan exists."
+  ],
+  "pull_quote": "A directive that stops at the door of a charity leaves the women it was meant for outside",
+  "pull_quote_by": "Ulukbek Erkin uulu",
+  "people_quoted": [
+    {
+      "name": "Gulnara Sadyk",
+      "role": "Lawyer, Legal Defense Guild",
+      "canon": true
+    },
+    {
+      "name": "Kunduz Yusupova",
+      "role": "Founder, Baspana shelter",
+      "canon": true
+    },
+    {
+      "name": "Ulukbek Erkin uulu",
+      "role": "Disability campaigner",
+      "canon": true
+    },
+    {
+      "name": "Aikerim Kalbaeva",
+      "role": "Minister of Labour and Social Protection",
+      "canon": true
+    }
+  ],
+  "image": "photos/old-talas-gate.jpg",
+  "published": "2026-12-08T05:32+06:00",
+  "cites": [
+    {
+      "paper": "IradOne",
+      "headline": "Courts Heard 312 Domestic-Violence Cases in 2025, Up 21% on a Year Earlier",
+      "url": "https://iradone.com/news/2026-12-06-courts-heard-312-domestic-violence-cases-in-2025-up-21-on-a-year-earli.html",
+      "date": "2026-12-06"
+    }
+  ]
+}
