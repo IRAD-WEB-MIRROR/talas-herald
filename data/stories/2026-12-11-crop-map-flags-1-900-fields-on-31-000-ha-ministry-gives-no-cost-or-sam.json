@@ -1,0 +1,48 @@
+{
+  "slug": "2026-12-11-crop-map-flags-1-900-fields-on-31-000-ha-ministry-gives-no-cost-or-sam",
+  "kind": "story",
+  "headline": "Crop map flags 1,900 fields on 31,000 ha; ministry gives no cost or sample size",
+  "dek": "Flagged fields cluster at the tail of the Eski-Aryk canal, but the map will not guide water until spring 2027, and nothing is published field by field.",
+  "dateline": "TALAS",
+  "section": "News",
+  "byline": "Kubat Duishenaliev",
+  "tags": [
+    "agriculture",
+    "irrigation",
+    "Eski-Aryk",
+    "satellite imagery",
+    "Chu oasis",
+    "Talas valley"
+  ],
+  "paragraphs": [
+    "The Ministry of Agriculture and Water Resources has run a pilot satellite \"crop map\" over the 2026 season and flagged about 1,900 fields in the Talas valley and the Chu oasis as yielding well below their neighbours. The pilot covers about 31,000 hectares. The ministry told farmers of the results on 8 December.",
+    "The map is a web layer built from public satellite images. It identifies what grew in each field and marks those whose yield fell well short of the fields around them. The ministry calls the work the crop map pilot, a working name rather than a new body or contract. Ministry staff say the clearest pattern was in fields at the tail of the Eski-Aryk canal, whose rebuilt sections are due to carry spring water more evenly.",
+    "Minister Melis Nurmatov presented it as a planning tool. \"It is a map for planning water, not for knocking on doors,\" he said. The ministry says the results will inform the 2027 spring water schedule and its small processing lines, and that it will not be used for inspections. Nothing is published field by field.",
+    "TSU agronomists checked a sample of the flagged fields on the ground. Dr Myktybek Abylov, the agronomist at Talas State University, said the checks were meant to test whether the satellite flags matched what a person sees standing in the field. He cautioned against reading every flag as a water problem. \"Low yield has many causes: seed, a late sowing, frost, a field left half-fallow. Water is only one of them,\" he said. The ministry has not said how many of the 1,900 fields were visited, so the share verified on the ground is unknown.",
+    "Nor has it given a cost for the analysis. The imagery is public, but staff time, computing and the TSU field checks are not free, and no budget line has been named. Winter imagery is not used because the fields lie under snow, so the first live season is spring 2027. The ministry has published a provisional seasonal water schedule by 15 April each year since 2021, after Chu farmers petitioned in 2019, and the map is meant to feed that document.",
+    "Toktosun Abdraev, who grows potatoes in the Chu oasis, was cautious. He harvested 11 tonnes this autumn and keeps a four-tonne cellar. \"Who sees this map? If my field is marked, does my canal turn get longer or shorter? Or do I just get a phone call?\" he said. He added that farmers at the tail of any canal have long said they get water last, and that a satellite had now said the same thing.",
+    "That is the test the Herald would apply to the 1,900 flags. The rebuilt sections of the Eski-Aryk canal are meant to even out spring deliveries, and the final 9 km of the canal went to tender recently at 41.5 million som, with donor partners unnamed. If tail-end fields still lag after the work, the map will show it. If rotas are not changed, it may be another map.",
+    "The ministry says the next step is to run the method on the 2027 growing season from spring. Who will be able to view the results, and whether water users' associations or individual farmers will see their own fields, has not been settled."
+  ],
+  "pull_quote": "Low yield has many causes: seed, a late sowing, frost, a field left half-fallow. Water is only one of them",
+  "pull_quote_by": "Dr Myktybek Abylov",
+  "people_quoted": [
+    {
+      "name": "Melis Nurmatov",
+      "role": "Minister of Agriculture and Water Resources",
+      "canon": true
+    },
+    {
+      "name": "Myktybek Abylov",
+      "role": "Agronomist, Talas State University",
+      "canon": true
+    },
+    {
+      "name": "Toktosun Abdraev",
+      "role": "Chu oasis farmer",
+      "canon": true
+    }
+  ],
+  "image": "photos/chu-canal.jpg",
+  "published": "2026-12-11T05:33+06:00"
+}
