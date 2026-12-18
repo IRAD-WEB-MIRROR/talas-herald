@@ -1,0 +1,66 @@
+{
+  "slug": "2026-12-19-41-report-losing-money-to-fake-work-abroad-offers-ministry-puts-total",
+  "kind": "story",
+  "headline": "41 report losing money to fake work-abroad offers; ministry puts total at 52,000 som",
+  "dek": "The Labour Ministry gives no split by trade and no estimate of unreported cases, and the police say only that reports are \"logged and checked\".",
+  "dateline": "TALAS",
+  "section": "News",
+  "byline": "Nadia Osmonalieva",
+  "tags": [
+    "labour",
+    "fraud",
+    "migration",
+    "Ministry of Labour and Social Protection",
+    "police"
+  ],
+  "paragraphs": [
+    "Forty-one people have reported losing money to fake offers of work abroad since 1 January, the Ministry of Labour and Social Protection said on 16 December. Twenty-six of the reports came from Talas, 12 from Nurzhan and three from elsewhere in the Irad Special Economic Zone. The ministry puts the total loss at about 52,000 som.",
+    "That is an average of roughly 1,270 som a report, more than the 1,040 som the Territorial Statistics Office gives as the third-quarter subsistence minimum for a working-age adult. The advance fees asked ranged from about 400 to 2,000 som, the top figure being twice the minimum monthly wage of 1,000 som. They were presented as charges for \"registration\", \"medical checks\" or \"visa letters\" and were to be paid before any contract existed.",
+    "According to the ministry, the offers were for building sites and shift (vakhta) work in Russia and for farm work in Kazakhstan. They spread mainly through chat apps and classified boards. Several, it said, used the dollar's rise on the bazaar and the squeeze on state pay as the hook, promising wages that would look large against som incomes. The street rate at the Bazar-i Kalan changers this morning was 11.90 som to the dollar on the sell side, against the official 8.40.",
+    "The ministry tied the warning to its count of 1,860 migrants' families back from Russia since September, which IradOne reported on Wednesday and the government repeated in a statement on Thursday. Men home without work, it said, are the likeliest targets. Minister Aikerim Kalbaeva said no honest employer asks for money before a contract is signed.",
+    "A Nurzhan plasterer, Dmitri Rogozhin, 41, told the Herald he sent 900 som for a \"visa letter\" to a man who had offered a site job in Russia through a chat app. The contact stopped answering the next day. \"He wrote that a month there paid in dollars what I earn here in a year,\" Mr Rogozhin said. \"I had been back from Russia since October and I wanted to believe him.\" He has not reported the loss, he said, because the sum seemed too small for a police station.",
+    "That reluctance is the gap in the figures. The ministry gave no breakdown of the 41 reports by trade, month or the way the money was sent, and no estimate of cases never reported. Gulnara Sadyk of the Legal Defense Guild said a count built from complaints is a floor, not a measure. \"A man who has lost 400 som rarely goes to a police station,\" she said. The ministry did not say by deadline how many reports it had passed to the police.",
+    "Maj. Kanat Abdyrakhmanov, press officer of Talas City Police, said that reports are logged and checked. Capt. Yelena Gavrilyuk, her counterpart in Nurzhan, gave the same line. Neither said how many of the reports have become criminal cases, whether any senders have been identified, or whether the chat accounts and boards involved have been asked to remove the offers.",
+    "The ministry's own advice is to pay nothing before a signed contract, and to check any offer with the family-allowance office or a police station before sending money. It announced no new checking service, hotline or list of approved recruiters, and no change to what the allowance offices can do for returning families. Asked what more it could do beyond warnings, the ministry pointed back to that advice.",
+    "Whether the 41 reports grow depends partly on how many of the 1,860 returned families remain without work through the winter. The ministry did not say when it will next publish the count."
+  ],
+  "pull_quote": "A man who has lost 400 som rarely goes to a police station",
+  "pull_quote_by": "Gulnara Sadyk, Legal Defense Guild",
+  "people_quoted": [
+    {
+      "name": "Aikerim Kalbaeva",
+      "role": "Minister of Labour and Social Protection",
+      "canon": true
+    },
+    {
+      "name": "Kanat Abdyrakhmanov",
+      "role": "Press officer, Talas City Police",
+      "canon": true
+    },
+    {
+      "name": "Yelena Gavrilyuk",
+      "role": "Press officer, Nurzhan City Police",
+      "canon": true
+    },
+    {
+      "name": "Gulnara Sadyk",
+      "role": "Legal Defense Guild",
+      "canon": true
+    },
+    {
+      "name": "Dmitri Rogozhin",
+      "role": "Plasterer, Nurzhan",
+      "canon": false
+    }
+  ],
+  "image": "photos/phone-repair.jpg",
+  "published": "2026-12-19T05:33+06:00",
+  "cites": [
+    {
+      "paper": "IradOne",
+      "headline": "1,860 Migrant Families Back From Russia Since September, Labour Ministry Says",
+      "url": "https://iradone.com/news/2026-12-16-1-860-migrant-families-back-from-russia-since-september-labour-ministr.html",
+      "date": "2026-12-16"
+    }
+  ]
+}
