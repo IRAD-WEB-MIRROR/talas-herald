@@ -1,47 +1,75 @@
 {
  "outlet": "The Talas Herald",
  "sites": {
-  "rh.health.iradgov.org": [
+  "mejlis.iradgov.org": [
    {
-    "title": "Publish the heart lab's price before the first stent",
-    "url": "https://talasherald.com/news/2026-12-19-publish-the-heart-lab-s-price-before-the-first-stent.html",
-    "date": "2026-12-19"
+    "title": "Up to eight farm freight points listed for 2027; no cost, operator or site chosen",
+    "url": "https://talasherald.com/news/2026-12-21-up-to-eight-farm-freight-points-listed-for-2027-no-cost-operator-or-si.html",
+    "date": "2026-12-21"
    },
    {
-    "title": "New heart lab has 96 patients waiting; stent co-payment not published",
-    "url": "https://talasherald.com/news/2026-12-19-new-heart-lab-has-96-patients-waiting-stent-co-payment-not-published.html",
-    "date": "2026-12-19"
+    "title": "6,100 families wait for city flats; the 495-flat Alma-Bak complex is private",
+    "url": "https://talasherald.com/news/2026-12-21-6-100-families-wait-for-city-flats-the-495-flat-alma-bak-complex-is-pr.html",
+    "date": "2026-12-21"
    },
    {
-    "title": "Ministry runs two-hour free HIV test stand at Talas bus station",
-    "url": "https://talasherald.com/news/2026-12-04-ministry-runs-two-hour-free-hiv-test-stand-at-talas-bus-station.html",
+    "title": "Ministry of Economy side wins civil service futsal title, beating Mejlis staff 4–2",
+    "url": "https://talasherald.com/news/2026-12-18-ministry-of-economy-side-wins-civil-service-futsal-title-beating-mejli.html",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "2027 budget keeps tax rates at 15, 10 and 12 per cent; \"administration\" left undefined",
+    "url": "https://talasherald.com/news/2026-12-17-2027-budget-keeps-tax-rates-at-15-10-and-12-per-cent-administration-le.html",
+    "date": "2026-12-17"
+   },
+   {
+    "title": "Re-measure Bazar-Korgon's old plots, but say who pays and by when",
+    "url": "https://talasherald.com/news/2026-12-12-re-measure-bazar-korgon-s-old-plots-but-say-who-pays-and-by-when.html",
+    "date": "2026-12-12"
+   },
+   {
+    "title": "1,150 Bazar-Korgon plots carry pre-2010 measurements; no cost for re-survey",
+    "url": "https://talasherald.com/news/2026-12-11-1-150-bazar-korgon-plots-carry-pre-2010-measurements-no-cost-for-re-su.html",
+    "date": "2026-12-11"
+   },
+   {
+    "title": "Ministry lists 24 small farm processing lines for 2027, with no total cost given",
+    "url": "https://talasherald.com/news/2026-12-09-ministry-lists-24-small-farm-processing-lines-for-2027-with-no-total-c.html",
+    "date": "2026-12-09"
+   },
+   {
+    "title": "142 school psychologists for 555,000 pupils; 26 posts empty, most in districts",
+    "url": "https://talasherald.com/news/2026-12-08-142-school-psychologists-for-555-000-pupils-26-posts-empty-most-in-dis.html",
+    "date": "2026-12-08"
+   },
+   {
+    "title": "Talas women's shelter has four entrance steps, no ramp and a voice-only hotline",
+    "url": "https://talasherald.com/news/2026-12-08-talas-women-s-shelter-has-four-entrance-steps-no-ramp-and-a-voice-only.html",
+    "date": "2026-12-08"
+   },
+   {
+    "title": "Eski-Aryk's last 9 km should come with the first 14 km's costs",
+    "url": "https://talasherald.com/news/2026-12-05-eski-aryk-s-last-9-km-should-come-with-the-first-14-km-s-costs.html",
+    "date": "2026-12-05"
+   },
+   {
+    "title": "Eski-Aryk final 9 km goes to tender at 41.5m som; donor partners unnamed",
+    "url": "https://talasherald.com/news/2026-12-04-eski-aryk-final-9-km-goes-to-tender-at-41-5m-som-donor-partners-unname.html",
     "date": "2026-12-04"
-   }
-  ],
-  "health.iradgov.org": [
-   {
-    "title": "Publish the heart lab's price before the first stent",
-    "url": "https://talasherald.com/news/2026-12-19-publish-the-heart-lab-s-price-before-the-first-stent.html",
-    "date": "2026-12-19"
    },
    {
-    "title": "New heart lab has 96 patients waiting; stent co-payment not published",
-    "url": "https://talasherald.com/news/2026-12-19-new-heart-lab-has-96-patients-waiting-stent-co-payment-not-published.html",
-    "date": "2026-12-19"
+    "title": "Chinese grid engineers visit Iradenergo; no contract, credit or order signed",
+    "url": "https://talasherald.com/news/2026-12-02-chinese-grid-engineers-visit-iradenergo-no-contract-credit-or-order-si.html",
+    "date": "2026-12-02"
    },
    {
-    "title": "Ministry runs two-hour free HIV test stand at Talas bus station",
-    "url": "https://talasherald.com/news/2026-12-04-ministry-runs-two-hour-free-hiv-test-stand-at-talas-bus-station.html",
-    "date": "2026-12-04"
+    "title": "Customs expects 4.7bn som, 200m above plan; hauliers pay in queues",
+    "url": "https://talasherald.com/news/2026-11-30-customs-expects-4-7bn-som-200m-above-plan-hauliers-pay-in-queues.html",
+    "date": "2026-11-30"
    },
    {
-    "title": "Iyık Janyl maternity hospital records 6.1 kg boy, 300 g above its 2014 record",
-    "url": "https://talasherald.com/news/2026-12-03-iyk-janyl-maternity-hospital-records-6-1-kg-boy-300-g-above-its-2014-r.html",
-    "date": "2026-12-03"
-   },
-   {
-    "title": "Meningitis notifications fall to 13 from 20; ministry offers no cause",
-    "url": "https://talasherald.com/news/2026-11-28-meningitis-notifications-fall-to-13-from-20-ministry-offers-no-cause.html",
+    "title": "Public staff should know the 2027 campaign rules before March",
+    "url": "https://talasherald.com/news/2026-11-28-public-staff-should-know-the-2027-campaign-rules-before-march.html",
     "date": "2026-11-28"
    },
    {
@@ -50,12 +78,171 @@
     "date": "2026-11-28"
    },
    {
+    "title": "Iradenergo to study 2 MW floating solar at Kyzyl-Adyr; winter peak stays with Toktogul",
+    "url": "https://talasherald.com/news/2026-11-27-iradenergo-to-study-2-mw-floating-solar-at-kyzyl-adyr-winter-peak-stay.html",
+    "date": "2026-11-27"
+   },
+   {
+    "title": "Fuel sales tax up 9% to 468m som on flat prices; Chatkal diesel unrecorded",
+    "url": "https://talasherald.com/news/2026-11-25-fuel-sales-tax-up-9-to-468m-som-on-flat-prices-chatkal-diesel-unrecord.html",
+    "date": "2026-11-25"
+   },
+   {
+    "title": "NurGaz paid 10.9bn som to the budget, a third of 2026 revenue as 2027 draft nears",
+    "url": "https://talasherald.com/news/2026-11-25-nurgaz-paid-10-9bn-som-to-the-budget-a-third-of-2026-revenue-as-2027-d.html",
+    "date": "2026-11-25"
+   },
+   {
+    "title": "Grain harvest closes at 486,300 tonnes; stores full, prices low, diesel not",
+    "url": "https://talasherald.com/news/2026-11-24-grain-harvest-closes-at-486-300-tonnes-stores-full-prices-low-diesel-n.html",
+    "date": "2026-11-24"
+   },
+   {
+    "title": "Donor cuts Talas hydrology grant 30% to US$420,000; gauges stay, glacier work slows",
+    "url": "https://talasherald.com/news/2026-11-23-donor-cuts-talas-hydrology-grant-30-to-us-420-000-gauges-stay-glacier.html",
+    "date": "2026-11-23"
+   },
+   {
+    "title": "Nurzhan's air needs a source count, a gas date and a refuse figure",
+    "url": "https://talasherald.com/news/2026-11-21-nurzhan-s-air-needs-a-source-count-a-gas-date-and-a-refuse-figure.html",
+    "date": "2026-11-21"
+   },
+   {
+    "title": "Nurzhan air hits AQI 196 against Talas 106; heat plant gas switch still unfunded",
+    "url": "https://talasherald.com/news/2026-11-21-nurzhan-air-hits-aqi-196-against-talas-106-heat-plant-gas-switch-still.html",
+    "date": "2026-11-21"
+   },
+   {
+    "title": "Bishkek sets 105bn som for schools; Talas has yet to see its own education chapter",
+    "url": "https://talasherald.com/news/2026-11-19-bishkek-sets-105bn-som-for-schools-talas-has-yet-to-see-its-own-educat.html",
+    "date": "2026-11-19"
+   },
+   {
+    "title": "UK sanctions turn eyes on Kazakh pipes; Irad's crude rides them on Kyrgyz paper",
+    "url": "https://talasherald.com/news/2026-11-18-uk-sanctions-turn-eyes-on-kazakh-pipes-irad-s-crude-rides-them-on-kyrg.html",
+    "date": "2026-11-18"
+   },
+   {
+    "title": "Kyrgyz pay up 29.4% to about 5,330 Iradi som; ISEZ's last average was 3,250",
+    "url": "https://talasherald.com/news/2026-11-17-kyrgyz-pay-up-29-4-to-about-5-330-iradi-som-isez-s-last-average-was-3.html",
+    "date": "2026-11-17"
+   },
+   {
+    "title": "Tashkent drafts 2027 budget on 7% growth; Irad's public pay stays in som at 8.40",
+    "url": "https://talasherald.com/news/2026-11-16-tashkent-drafts-2027-budget-on-7-growth-irad-s-public-pay-stays-in-som.html",
+    "date": "2026-11-16"
+   },
+   {
+    "title": "Teachers asked in June. The 2027 budget should answer them",
+    "url": "https://talasherald.com/news/2026-11-14-teachers-asked-in-june-the-2027-budget-should-answer-them.html",
+    "date": "2026-11-14"
+   },
+   {
+    "title": "Bishkek signs wage indexing; Irad pay stays at 8.40 against a street 11.95",
+    "url": "https://talasherald.com/news/2026-11-13-bishkek-signs-wage-indexing-irad-pay-stays-at-8-40-against-a-street-11.html",
+    "date": "2026-11-13"
+   },
+   {
     "title": "Donor adds IS 37.8m for clinics and health posts; list of sites not yet published",
     "url": "https://talasherald.com/news/2026-11-10-donor-adds-is-37-8m-for-clinics-and-health-posts-list-of-sites-not-yet.html",
     "date": "2026-11-10"
+   },
+   {
+    "title": "Bishkek and Tashkent talk power; Toktogul's buyers sit there, Irad does not",
+    "url": "https://talasherald.com/news/2026-11-02-bishkek-and-tashkent-talk-power-toktogul-s-buyers-sit-there-irad-does.html",
+    "date": "2026-11-02"
+   },
+   {
+    "title": "A halt on farmland conversion needs a count and a date",
+    "url": "https://talasherald.com/news/2026-10-31-a-halt-on-farmland-conversion-needs-a-count-and-a-date.html",
+    "date": "2026-10-31"
+   },
+   {
+    "title": "Farm output hits IS 6.1bn in nine months; volume up 12%, value only 6%",
+    "url": "https://talasherald.com/news/2026-10-29-farm-output-hits-is-6-1bn-in-nine-months-volume-up-12-value-only-6.html",
+    "date": "2026-10-29"
+   },
+   {
+    "title": "Maksat floats 9,000 bpd refinery at Kochkor-Ata; no investor, crude or cost named",
+    "url": "https://talasherald.com/news/2026-10-27-maksat-floats-9-000-bpd-refinery-at-kochkor-ata-no-investor-crude-or-c.html",
+    "date": "2026-10-27"
+   },
+   {
+    "title": "Samarkand talks on US trade proceed without Irad, though all three claimants attend",
+    "url": "https://talasherald.com/news/2026-10-23-samarkand-talks-on-us-trade-proceed-without-irad-though-all-three-clai.html",
+    "date": "2026-10-23"
+   },
+   {
+    "title": "Name the partners before public money goes into Sary-Bulak",
+    "url": "https://talasherald.com/news/2026-10-17-name-the-partners-before-public-money-goes-into-sary-bulak.html",
+    "date": "2026-10-17"
+   },
+   {
+    "title": "Sary-Bulak restart needs IS 168 million and 420 hires in first stage",
+    "url": "https://talasherald.com/news/2026-10-14-sary-bulak-restart-needs-is-168-million-and-420-hires-in-first-stage.html",
+    "date": "2026-10-14"
+   },
+   {
+    "title": "Customs roadmap with Kazakhstan puts scanner costs on ISEZ budget and carriers",
+    "url": "https://talasherald.com/news/2026-10-13-customs-roadmap-with-kazakhstan-puts-scanner-costs-on-isez-budget-and.html",
+    "date": "2026-10-13"
+   },
+   {
+    "title": "Supreme Court puts its case register online; inability petition awaits a date",
+    "url": "https://talasherald.com/news/2026-10-09-supreme-court-puts-its-case-register-online-inability-petition-awaits.html",
+    "date": "2026-10-09"
+   },
+   {
+    "title": "Tulpar club's owner asks court to stop Ilyasov using the name",
+    "url": "https://talasherald.com/news/2026-10-02-tulpar-club-owner-asks-court-to-stop-ilyasov-using-the-name.html",
+    "date": "2026-10-02"
+   },
+   {
+    "title": "Lieutenant Governor's office sets IS 41 million for school textbooks",
+    "url": "https://talasherald.com/news/2026-09-28-lieutenant-governor-s-office-sets-is-41-million-for-school-textbooks.html",
+    "date": "2026-09-28"
+   }
+  ],
+  "railways.iradgov.org": [
+   {
+    "title": "Up to eight farm freight points listed for 2027; no cost, operator or site chosen",
+    "url": "https://talasherald.com/news/2026-12-21-up-to-eight-farm-freight-points-listed-for-2027-no-cost-operator-or-si.html",
+    "date": "2026-12-21"
+   },
+   {
+    "title": "21.4m som Sary-Bulak spur tender closes; railway silent on 2027 tonnage",
+    "url": "https://talasherald.com/news/2026-11-26-21-4m-som-sary-bulak-spur-tender-closes-railway-silent-on-2027-tonnage.html",
+    "date": "2026-11-26"
+   }
+  ],
+  "talas-sut.com": [
+   {
+    "title": "Up to eight farm freight points listed for 2027; no cost, operator or site chosen",
+    "url": "https://talasherald.com/news/2026-12-21-up-to-eight-farm-freight-points-listed-for-2027-no-cost-operator-or-si.html",
+    "date": "2026-12-21"
+   },
+   {
+    "title": "Chamber asks if Irad should go to Bishkek forum; no budget, date or stand size",
+    "url": "https://talasherald.com/news/2026-12-16-chamber-asks-if-irad-should-go-to-bishkek-forum-no-budget-date-or-stan.html",
+    "date": "2026-12-16"
+   },
+   {
+    "title": "Ministry lists 24 small farm processing lines for 2027, with no total cost given",
+    "url": "https://talasherald.com/news/2026-12-09-ministry-lists-24-small-farm-processing-lines-for-2027-with-no-total-c.html",
+    "date": "2026-12-09"
    }
   ],
   "talasuniversity.org": [
+   {
+    "title": "Up to eight farm freight points listed for 2027; no cost, operator or site chosen",
+    "url": "https://talasherald.com/news/2026-12-21-up-to-eight-farm-freight-points-listed-for-2027-no-cost-operator-or-si.html",
+    "date": "2026-12-21"
+   },
+   {
+    "title": "6,100 families wait for city flats; the 495-flat Alma-Bak complex is private",
+    "url": "https://talasherald.com/news/2026-12-21-6-100-families-wait-for-city-flats-the-495-flat-alma-bak-complex-is-pr.html",
+    "date": "2026-12-21"
+   },
    {
     "title": "New heart lab has 96 patients waiting; stent co-payment not published",
     "url": "https://talasherald.com/news/2026-12-19-new-heart-lab-has-96-patients-waiting-stent-co-payment-not-published.html",
@@ -557,7 +744,29 @@
     "date": "2026-09-23"
    }
   ],
+  "talas.iradgov.org": [
+   {
+    "title": "6,100 families wait for city flats; the 495-flat Alma-Bak complex is private",
+    "url": "https://talasherald.com/news/2026-12-21-6-100-families-wait-for-city-flats-the-495-flat-alma-bak-complex-is-pr.html",
+    "date": "2026-12-21"
+   },
+   {
+    "title": "Ministry of Economy side wins civil service futsal title, beating Mejlis staff 4–2",
+    "url": "https://talasherald.com/news/2026-12-18-ministry-of-economy-side-wins-civil-service-futsal-title-beating-mejli.html",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "Film festival plans Old City courtyards for 2027; no budget or venue list yet",
+    "url": "https://talasherald.com/news/2026-12-01-film-festival-plans-old-city-courtyards-for-2027-no-budget-or-venue-li.html",
+    "date": "2026-12-01"
+   }
+  ],
   "stats.iradgov.org": [
+   {
+    "title": "6,100 families wait for city flats; the 495-flat Alma-Bak complex is private",
+    "url": "https://talasherald.com/news/2026-12-21-6-100-families-wait-for-city-flats-the-495-flat-alma-bak-complex-is-pr.html",
+    "date": "2026-12-21"
+   },
    {
     "title": "41 report losing money to fake work-abroad offers; ministry puts total at 52,000 som",
     "url": "https://talasherald.com/news/2026-12-19-41-report-losing-money-to-fake-work-abroad-offers-ministry-puts-total.html",
@@ -634,431 +843,12 @@
     "date": "2026-10-17"
    }
   ],
-  "kopuro.org": [
-   {
-    "title": "41 report losing money to fake work-abroad offers; ministry puts total at 52,000 som",
-    "url": "https://talasherald.com/news/2026-12-19-41-report-losing-money-to-fake-work-abroad-offers-ministry-puts-total.html",
-    "date": "2026-12-19"
-   },
-   {
-    "title": "Customs finds opioids in 41 postal packets this year, against 27 in 2025",
-    "url": "https://talasherald.com/news/2026-12-12-customs-finds-opioids-in-41-postal-packets-this-year-against-27-in-202.html",
-    "date": "2026-12-12"
-   },
-   {
-    "title": "Talas women's shelter has four entrance steps, no ramp and a voice-only hotline",
-    "url": "https://talasherald.com/news/2026-12-08-talas-women-s-shelter-has-four-entrance-steps-no-ramp-and-a-voice-only.html",
-    "date": "2026-12-08"
-   },
-   {
-    "title": "Ministry runs two-hour free HIV test stand at Talas bus station",
-    "url": "https://talasherald.com/news/2026-12-04-ministry-runs-two-hour-free-hiv-test-stand-at-talas-bus-station.html",
-    "date": "2026-12-04"
-   },
-   {
-    "title": "Meningitis notifications fall to 13 from 20; ministry offers no cause",
-    "url": "https://talasherald.com/news/2026-11-28-meningitis-notifications-fall-to-13-from-20-ministry-offers-no-cause.html",
-    "date": "2026-11-28"
-   },
-   {
-    "title": "A comic apologises to Kazakhstan; Irad has waited since 1993 for no apology",
-    "url": "https://talasherald.com/news/2026-11-05-a-comic-apologises-to-kazakhstan-irad-has-waited-since-1993-for-no-apo.html",
-    "date": "2026-11-05"
-   }
-  ],
-  "economy.iradgov.org": [
-   {
-    "title": "Ministry of Economy side wins civil service futsal title, beating Mejlis staff 4–2",
-    "url": "https://talasherald.com/news/2026-12-18-ministry-of-economy-side-wins-civil-service-futsal-title-beating-mejli.html",
-    "date": "2026-12-18"
-   },
-   {
-    "title": "2027 budget keeps tax rates at 15, 10 and 12 per cent; \"administration\" left undefined",
-    "url": "https://talasherald.com/news/2026-12-17-2027-budget-keeps-tax-rates-at-15-10-and-12-per-cent-administration-le.html",
-    "date": "2026-12-17"
-   },
-   {
-    "title": "Chamber asks if Irad should go to Bishkek forum; no budget, date or stand size",
-    "url": "https://talasherald.com/news/2026-12-16-chamber-asks-if-irad-should-go-to-bishkek-forum-no-budget-date-or-stan.html",
-    "date": "2026-12-16"
-   },
-   {
-    "title": "Cement output up 24% to 468,000 t; no new kiln line planned for 2027",
-    "url": "https://talasherald.com/news/2026-12-09-cement-output-up-24-to-468-000-t-no-new-kiln-line-planned-for-2027.html",
-    "date": "2026-12-09"
-   },
-   {
-    "title": "142 school psychologists for 555,000 pupils; 26 posts empty, most in districts",
-    "url": "https://talasherald.com/news/2026-12-08-142-school-psychologists-for-555-000-pupils-26-posts-empty-most-in-dis.html",
-    "date": "2026-12-08"
-   },
-   {
-    "title": "Customs expects 4.7bn som, 200m above plan; hauliers pay in queues",
-    "url": "https://talasherald.com/news/2026-11-30-customs-expects-4-7bn-som-200m-above-plan-hauliers-pay-in-queues.html",
-    "date": "2026-11-30"
-   },
-   {
-    "title": "Deputy asks Commission if 260,000 public staff may campaign in 2027",
-    "url": "https://talasherald.com/news/2026-11-28-deputy-asks-commission-if-260-000-public-staff-may-campaign-in-2027.html",
-    "date": "2026-11-28"
-   },
-   {
-    "title": "Lower Naryn registers 71 new firms in nine months, 31 of them in Bazar-Korgon",
-    "url": "https://talasherald.com/news/2026-11-26-lower-naryn-registers-71-new-firms-in-nine-months-31-of-them-in-bazar.html",
-    "date": "2026-11-26"
-   },
-   {
-    "title": "Fuel sales tax up 9% to 468m som on flat prices; Chatkal diesel unrecorded",
-    "url": "https://talasherald.com/news/2026-11-25-fuel-sales-tax-up-9-to-468m-som-on-flat-prices-chatkal-diesel-unrecord.html",
-    "date": "2026-11-25"
-   },
-   {
-    "title": "NurGaz paid 10.9bn som to the budget, a third of 2026 revenue as 2027 draft nears",
-    "url": "https://talasherald.com/news/2026-11-25-nurgaz-paid-10-9bn-som-to-the-budget-a-third-of-2026-revenue-as-2027-d.html",
-    "date": "2026-11-25"
-   },
-   {
-    "title": "Donor cuts Talas hydrology grant 30% to US$420,000; gauges stay, glacier work slows",
-    "url": "https://talasherald.com/news/2026-11-23-donor-cuts-talas-hydrology-grant-30-to-us-420-000-gauges-stay-glacier.html",
-    "date": "2026-11-23"
-   },
-   {
-    "title": "Nurzhan's air needs a source count, a gas date and a refuse figure",
-    "url": "https://talasherald.com/news/2026-11-21-nurzhan-s-air-needs-a-source-count-a-gas-date-and-a-refuse-figure.html",
-    "date": "2026-11-21"
-   },
-   {
-    "title": "Bishkek sets 105bn som for schools; Talas has yet to see its own education chapter",
-    "url": "https://talasherald.com/news/2026-11-19-bishkek-sets-105bn-som-for-schools-talas-has-yet-to-see-its-own-educat.html",
-    "date": "2026-11-19"
-   },
-   {
-    "title": "UK sanctions turn eyes on Kazakh pipes; Irad's crude rides them on Kyrgyz paper",
-    "url": "https://talasherald.com/news/2026-11-18-uk-sanctions-turn-eyes-on-kazakh-pipes-irad-s-crude-rides-them-on-kyrg.html",
-    "date": "2026-11-18"
-   },
-   {
-    "title": "Kyrgyz pay up 29.4% to about 5,330 Iradi som; ISEZ's last average was 3,250",
-    "url": "https://talasherald.com/news/2026-11-17-kyrgyz-pay-up-29-4-to-about-5-330-iradi-som-isez-s-last-average-was-3.html",
-    "date": "2026-11-17"
-   },
-   {
-    "title": "Tashkent drafts 2027 budget on 7% growth; Irad's public pay stays in som at 8.40",
-    "url": "https://talasherald.com/news/2026-11-16-tashkent-drafts-2027-budget-on-7-growth-irad-s-public-pay-stays-in-som.html",
-    "date": "2026-11-16"
-   },
-   {
-    "title": "Teachers asked in June. The 2027 budget should answer them",
-    "url": "https://talasherald.com/news/2026-11-14-teachers-asked-in-june-the-2027-budget-should-answer-them.html",
-    "date": "2026-11-14"
-   },
-   {
-    "title": "Bishkek signs wage indexing; Irad pay stays at 8.40 against a street 11.95",
-    "url": "https://talasherald.com/news/2026-11-13-bishkek-signs-wage-indexing-irad-pay-stays-at-8-40-against-a-street-11.html",
-    "date": "2026-11-13"
-   },
-   {
-    "title": "A halt on farmland conversion needs a count and a date",
-    "url": "https://talasherald.com/news/2026-10-31-a-halt-on-farmland-conversion-needs-a-count-and-a-date.html",
-    "date": "2026-10-31"
-   },
-   {
-    "title": "Farm output hits IS 6.1bn in nine months; volume up 12%, value only 6%",
-    "url": "https://talasherald.com/news/2026-10-29-farm-output-hits-is-6-1bn-in-nine-months-volume-up-12-value-only-6.html",
-    "date": "2026-10-29"
-   },
-   {
-    "title": "Maksat says valley farmland should stop becoming house plots; no rule changed",
-    "url": "https://talasherald.com/news/2026-10-29-maksat-says-valley-farmland-should-stop-becoming-house-plots-no-rule-c.html",
-    "date": "2026-10-29"
-   },
-   {
-    "title": "Kyrgyzstan caps coal for 90 days; Irad's buyers rely on merchants' own prices",
-    "url": "https://talasherald.com/news/2026-10-26-kyrgyzstan-caps-coal-for-90-days-irad-s-buyers-rely-on-merchants-own-p.html",
-    "date": "2026-10-26"
-   },
-   {
-    "title": "Ministry proposes halting potato imports until March as harvest outruns demand",
-    "url": "https://talasherald.com/news/2026-10-05-ministry-proposes-halting-potato-imports-until-march-as-harvest.html",
-    "date": "2026-10-05"
-   },
-   {
-    "title": "Swiss wind orchestra to march down Liberty Boulevard on 18 October",
-    "url": "https://talasherald.com/news/2026-10-03-swiss-wind-orchestra-to-march-down-liberty-boulevard-on-18-october.html",
-    "date": "2026-10-03"
-   }
-  ],
-  "mejlis.iradgov.org": [
-   {
-    "title": "Ministry of Economy side wins civil service futsal title, beating Mejlis staff 4–2",
-    "url": "https://talasherald.com/news/2026-12-18-ministry-of-economy-side-wins-civil-service-futsal-title-beating-mejli.html",
-    "date": "2026-12-18"
-   },
-   {
-    "title": "2027 budget keeps tax rates at 15, 10 and 12 per cent; \"administration\" left undefined",
-    "url": "https://talasherald.com/news/2026-12-17-2027-budget-keeps-tax-rates-at-15-10-and-12-per-cent-administration-le.html",
-    "date": "2026-12-17"
-   },
-   {
-    "title": "Re-measure Bazar-Korgon's old plots, but say who pays and by when",
-    "url": "https://talasherald.com/news/2026-12-12-re-measure-bazar-korgon-s-old-plots-but-say-who-pays-and-by-when.html",
-    "date": "2026-12-12"
-   },
-   {
-    "title": "1,150 Bazar-Korgon plots carry pre-2010 measurements; no cost for re-survey",
-    "url": "https://talasherald.com/news/2026-12-11-1-150-bazar-korgon-plots-carry-pre-2010-measurements-no-cost-for-re-su.html",
-    "date": "2026-12-11"
-   },
-   {
-    "title": "Ministry lists 24 small farm processing lines for 2027, with no total cost given",
-    "url": "https://talasherald.com/news/2026-12-09-ministry-lists-24-small-farm-processing-lines-for-2027-with-no-total-c.html",
-    "date": "2026-12-09"
-   },
-   {
-    "title": "142 school psychologists for 555,000 pupils; 26 posts empty, most in districts",
-    "url": "https://talasherald.com/news/2026-12-08-142-school-psychologists-for-555-000-pupils-26-posts-empty-most-in-dis.html",
-    "date": "2026-12-08"
-   },
-   {
-    "title": "Talas women's shelter has four entrance steps, no ramp and a voice-only hotline",
-    "url": "https://talasherald.com/news/2026-12-08-talas-women-s-shelter-has-four-entrance-steps-no-ramp-and-a-voice-only.html",
-    "date": "2026-12-08"
-   },
-   {
-    "title": "Eski-Aryk's last 9 km should come with the first 14 km's costs",
-    "url": "https://talasherald.com/news/2026-12-05-eski-aryk-s-last-9-km-should-come-with-the-first-14-km-s-costs.html",
-    "date": "2026-12-05"
-   },
-   {
-    "title": "Eski-Aryk final 9 km goes to tender at 41.5m som; donor partners unnamed",
-    "url": "https://talasherald.com/news/2026-12-04-eski-aryk-final-9-km-goes-to-tender-at-41-5m-som-donor-partners-unname.html",
-    "date": "2026-12-04"
-   },
-   {
-    "title": "Chinese grid engineers visit Iradenergo; no contract, credit or order signed",
-    "url": "https://talasherald.com/news/2026-12-02-chinese-grid-engineers-visit-iradenergo-no-contract-credit-or-order-si.html",
-    "date": "2026-12-02"
-   },
-   {
-    "title": "Customs expects 4.7bn som, 200m above plan; hauliers pay in queues",
-    "url": "https://talasherald.com/news/2026-11-30-customs-expects-4-7bn-som-200m-above-plan-hauliers-pay-in-queues.html",
-    "date": "2026-11-30"
-   },
-   {
-    "title": "Public staff should know the 2027 campaign rules before March",
-    "url": "https://talasherald.com/news/2026-11-28-public-staff-should-know-the-2027-campaign-rules-before-march.html",
-    "date": "2026-11-28"
-   },
-   {
-    "title": "Deputy asks Commission if 260,000 public staff may campaign in 2027",
-    "url": "https://talasherald.com/news/2026-11-28-deputy-asks-commission-if-260-000-public-staff-may-campaign-in-2027.html",
-    "date": "2026-11-28"
-   },
-   {
-    "title": "Iradenergo to study 2 MW floating solar at Kyzyl-Adyr; winter peak stays with Toktogul",
-    "url": "https://talasherald.com/news/2026-11-27-iradenergo-to-study-2-mw-floating-solar-at-kyzyl-adyr-winter-peak-stay.html",
-    "date": "2026-11-27"
-   },
-   {
-    "title": "Fuel sales tax up 9% to 468m som on flat prices; Chatkal diesel unrecorded",
-    "url": "https://talasherald.com/news/2026-11-25-fuel-sales-tax-up-9-to-468m-som-on-flat-prices-chatkal-diesel-unrecord.html",
-    "date": "2026-11-25"
-   },
-   {
-    "title": "NurGaz paid 10.9bn som to the budget, a third of 2026 revenue as 2027 draft nears",
-    "url": "https://talasherald.com/news/2026-11-25-nurgaz-paid-10-9bn-som-to-the-budget-a-third-of-2026-revenue-as-2027-d.html",
-    "date": "2026-11-25"
-   },
-   {
-    "title": "Grain harvest closes at 486,300 tonnes; stores full, prices low, diesel not",
-    "url": "https://talasherald.com/news/2026-11-24-grain-harvest-closes-at-486-300-tonnes-stores-full-prices-low-diesel-n.html",
-    "date": "2026-11-24"
-   },
-   {
-    "title": "Donor cuts Talas hydrology grant 30% to US$420,000; gauges stay, glacier work slows",
-    "url": "https://talasherald.com/news/2026-11-23-donor-cuts-talas-hydrology-grant-30-to-us-420-000-gauges-stay-glacier.html",
-    "date": "2026-11-23"
-   },
-   {
-    "title": "Nurzhan's air needs a source count, a gas date and a refuse figure",
-    "url": "https://talasherald.com/news/2026-11-21-nurzhan-s-air-needs-a-source-count-a-gas-date-and-a-refuse-figure.html",
-    "date": "2026-11-21"
-   },
-   {
-    "title": "Nurzhan air hits AQI 196 against Talas 106; heat plant gas switch still unfunded",
-    "url": "https://talasherald.com/news/2026-11-21-nurzhan-air-hits-aqi-196-against-talas-106-heat-plant-gas-switch-still.html",
-    "date": "2026-11-21"
-   },
-   {
-    "title": "Bishkek sets 105bn som for schools; Talas has yet to see its own education chapter",
-    "url": "https://talasherald.com/news/2026-11-19-bishkek-sets-105bn-som-for-schools-talas-has-yet-to-see-its-own-educat.html",
-    "date": "2026-11-19"
-   },
-   {
-    "title": "UK sanctions turn eyes on Kazakh pipes; Irad's crude rides them on Kyrgyz paper",
-    "url": "https://talasherald.com/news/2026-11-18-uk-sanctions-turn-eyes-on-kazakh-pipes-irad-s-crude-rides-them-on-kyrg.html",
-    "date": "2026-11-18"
-   },
-   {
-    "title": "Kyrgyz pay up 29.4% to about 5,330 Iradi som; ISEZ's last average was 3,250",
-    "url": "https://talasherald.com/news/2026-11-17-kyrgyz-pay-up-29-4-to-about-5-330-iradi-som-isez-s-last-average-was-3.html",
-    "date": "2026-11-17"
-   },
-   {
-    "title": "Tashkent drafts 2027 budget on 7% growth; Irad's public pay stays in som at 8.40",
-    "url": "https://talasherald.com/news/2026-11-16-tashkent-drafts-2027-budget-on-7-growth-irad-s-public-pay-stays-in-som.html",
-    "date": "2026-11-16"
-   },
-   {
-    "title": "Teachers asked in June. The 2027 budget should answer them",
-    "url": "https://talasherald.com/news/2026-11-14-teachers-asked-in-june-the-2027-budget-should-answer-them.html",
-    "date": "2026-11-14"
-   },
-   {
-    "title": "Bishkek signs wage indexing; Irad pay stays at 8.40 against a street 11.95",
-    "url": "https://talasherald.com/news/2026-11-13-bishkek-signs-wage-indexing-irad-pay-stays-at-8-40-against-a-street-11.html",
-    "date": "2026-11-13"
-   },
-   {
-    "title": "Donor adds IS 37.8m for clinics and health posts; list of sites not yet published",
-    "url": "https://talasherald.com/news/2026-11-10-donor-adds-is-37-8m-for-clinics-and-health-posts-list-of-sites-not-yet.html",
-    "date": "2026-11-10"
-   },
-   {
-    "title": "Bishkek and Tashkent talk power; Toktogul's buyers sit there, Irad does not",
-    "url": "https://talasherald.com/news/2026-11-02-bishkek-and-tashkent-talk-power-toktogul-s-buyers-sit-there-irad-does.html",
-    "date": "2026-11-02"
-   },
-   {
-    "title": "A halt on farmland conversion needs a count and a date",
-    "url": "https://talasherald.com/news/2026-10-31-a-halt-on-farmland-conversion-needs-a-count-and-a-date.html",
-    "date": "2026-10-31"
-   },
-   {
-    "title": "Farm output hits IS 6.1bn in nine months; volume up 12%, value only 6%",
-    "url": "https://talasherald.com/news/2026-10-29-farm-output-hits-is-6-1bn-in-nine-months-volume-up-12-value-only-6.html",
-    "date": "2026-10-29"
-   },
-   {
-    "title": "Maksat floats 9,000 bpd refinery at Kochkor-Ata; no investor, crude or cost named",
-    "url": "https://talasherald.com/news/2026-10-27-maksat-floats-9-000-bpd-refinery-at-kochkor-ata-no-investor-crude-or-c.html",
-    "date": "2026-10-27"
-   },
-   {
-    "title": "Samarkand talks on US trade proceed without Irad, though all three claimants attend",
-    "url": "https://talasherald.com/news/2026-10-23-samarkand-talks-on-us-trade-proceed-without-irad-though-all-three-clai.html",
-    "date": "2026-10-23"
-   },
-   {
-    "title": "Name the partners before public money goes into Sary-Bulak",
-    "url": "https://talasherald.com/news/2026-10-17-name-the-partners-before-public-money-goes-into-sary-bulak.html",
-    "date": "2026-10-17"
-   },
-   {
-    "title": "Sary-Bulak restart needs IS 168 million and 420 hires in first stage",
-    "url": "https://talasherald.com/news/2026-10-14-sary-bulak-restart-needs-is-168-million-and-420-hires-in-first-stage.html",
-    "date": "2026-10-14"
-   },
-   {
-    "title": "Customs roadmap with Kazakhstan puts scanner costs on ISEZ budget and carriers",
-    "url": "https://talasherald.com/news/2026-10-13-customs-roadmap-with-kazakhstan-puts-scanner-costs-on-isez-budget-and.html",
-    "date": "2026-10-13"
-   },
-   {
-    "title": "Supreme Court puts its case register online; inability petition awaits a date",
-    "url": "https://talasherald.com/news/2026-10-09-supreme-court-puts-its-case-register-online-inability-petition-awaits.html",
-    "date": "2026-10-09"
-   },
-   {
-    "title": "Tulpar club's owner asks court to stop Ilyasov using the name",
-    "url": "https://talasherald.com/news/2026-10-02-tulpar-club-owner-asks-court-to-stop-ilyasov-using-the-name.html",
-    "date": "2026-10-02"
-   },
-   {
-    "title": "Lieutenant Governor's office sets IS 41 million for school textbooks",
-    "url": "https://talasherald.com/news/2026-09-28-lieutenant-governor-s-office-sets-is-41-million-for-school-textbooks.html",
-    "date": "2026-09-28"
-   }
-  ],
-  "iradgov.org": [
-   {
-    "title": "Ministry of Economy side wins civil service futsal title, beating Mejlis staff 4–2",
-    "url": "https://talasherald.com/news/2026-12-18-ministry-of-economy-side-wins-civil-service-futsal-title-beating-mejli.html",
-    "date": "2026-12-18"
-   },
-   {
-    "title": "Central Asian power demand to rise 27% by 2030; Irad is not in the planning",
-    "url": "https://talasherald.com/news/2026-11-03-central-asian-power-demand-to-rise-27-by-2030-irad-is-not-in-the-plann.html",
-    "date": "2026-11-03"
-   }
-  ],
-  "talas.iradgov.org": [
-   {
-    "title": "Ministry of Economy side wins civil service futsal title, beating Mejlis staff 4–2",
-    "url": "https://talasherald.com/news/2026-12-18-ministry-of-economy-side-wins-civil-service-futsal-title-beating-mejli.html",
-    "date": "2026-12-18"
-   },
-   {
-    "title": "Film festival plans Old City courtyards for 2027; no budget or venue list yet",
-    "url": "https://talasherald.com/news/2026-12-01-film-festival-plans-old-city-courtyards-for-2027-no-budget-or-venue-li.html",
-    "date": "2026-12-01"
-   }
-  ],
-  "jandarm.iradgov.org": [
-   {
-    "title": "Ministry of Economy side wins civil service futsal title, beating Mejlis staff 4–2",
-    "url": "https://talasherald.com/news/2026-12-18-ministry-of-economy-side-wins-civil-service-futsal-title-beating-mejli.html",
-    "date": "2026-12-18"
-   },
-   {
-    "title": "Truckers: 9-hour waits at Chu Gate, loads opened twice; Customs to report in January",
-    "url": "https://talasherald.com/news/2026-12-14-truckers-9-hour-waits-at-chu-gate-loads-opened-twice-customs-to-report.html",
-    "date": "2026-12-14"
-   },
-   {
-    "title": "Bishkek links haulage e-permits with six countries; Irad's lorries, on Kyrgyz paper, have none",
-    "url": "https://talasherald.com/news/2026-11-12-bishkek-links-haulage-e-permits-with-six-countries-irad-s-lorries-on-k.html",
-    "date": "2026-11-12"
-   },
-   {
-    "title": "Bishkek's 327 km fence is done; Irad's Kyrgyz frontier has no fence and no agreement",
-    "url": "https://talasherald.com/news/2026-11-02-bishkek-s-327-km-fence-is-done-irad-s-kyrgyz-frontier-has-no-fence-and.html",
-    "date": "2026-11-02"
-   },
-   {
-    "title": "TSU dates Bronze Age site near Kara-Suu rock art to 1500–1200 BCE, tentatively",
-    "url": "https://talasherald.com/news/2026-10-30-tsu-dates-bronze-age-site-near-kara-suu-rock-art-to-15001200-bce-tenta.html",
-    "date": "2026-10-30"
-   },
-   {
-    "title": "Kyrgyz fish plant opens near Bishkek with 3,000-tonne capacity",
-    "url": "https://talasherald.com/news/2026-10-17-kyrgyz-fish-plant-opens-near-bishkek-with-3-000-tonne-capacity.html",
-    "date": "2026-10-17"
-   },
-   {
-    "title": "Komuz contest is open to highland players, if they can get travel permits",
-    "url": "https://talasherald.com/news/2026-10-08-komuz-contest-is-open-to-highland-players-if-they-can-get-travel.html",
-    "date": "2026-10-08"
-   }
-  ],
-  "iradleague.com": [
-   {
-    "title": "Ministry of Economy side wins civil service futsal title, beating Mejlis staff 4–2",
-    "url": "https://talasherald.com/news/2026-12-18-ministry-of-economy-side-wins-civil-service-futsal-title-beating-mejli.html",
-    "date": "2026-12-18"
-   },
-   {
-    "title": "Neftchi win title by a point, 63 to 62, as Naryn go down",
-    "url": "https://talasherald.com/news/2026-11-04-neftchi-win-title-by-a-point-63-to-62-as-naryn-go-down.html",
-    "date": "2026-11-04"
-   },
-   {
-    "title": "FFI fines Naryn Tash-Kömür IS 25,000 over unequipped medical room",
-    "url": "https://talasherald.com/news/2026-09-29-ffi-fines-naryn-tash-komur-is-25-000-over-unequipped-medical-room.html",
-    "date": "2026-09-29"
-   }
-  ],
   "talasbank.net": [
+   {
+    "title": "6,100 families wait for city flats; the 495-flat Alma-Bak complex is private",
+    "url": "https://talasherald.com/news/2026-12-21-6-100-families-wait-for-city-flats-the-495-flat-alma-bak-complex-is-pr.html",
+    "date": "2026-12-21"
+   },
    {
     "title": "Talasbank got US$64.2m in transfers in October; street rate cuts som pay-outs by 27%",
     "url": "https://talasherald.com/news/2026-12-18-talasbank-got-us-64-2m-in-transfers-in-october-street-rate-cuts-som-pa.html",
@@ -1203,6 +993,285 @@
     "title": "Bank of Irad says Tulparcoin is not money and buyers are on their own",
     "url": "https://talasherald.com/news/2026-09-25-bank-of-irad-says-tulparcoin-is-not-money.html",
     "date": "2026-09-25"
+   }
+  ],
+  "economy.iradgov.org": [
+   {
+    "title": "6,100 families wait for city flats; the 495-flat Alma-Bak complex is private",
+    "url": "https://talasherald.com/news/2026-12-21-6-100-families-wait-for-city-flats-the-495-flat-alma-bak-complex-is-pr.html",
+    "date": "2026-12-21"
+   },
+   {
+    "title": "Ministry of Economy side wins civil service futsal title, beating Mejlis staff 4–2",
+    "url": "https://talasherald.com/news/2026-12-18-ministry-of-economy-side-wins-civil-service-futsal-title-beating-mejli.html",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "2027 budget keeps tax rates at 15, 10 and 12 per cent; \"administration\" left undefined",
+    "url": "https://talasherald.com/news/2026-12-17-2027-budget-keeps-tax-rates-at-15-10-and-12-per-cent-administration-le.html",
+    "date": "2026-12-17"
+   },
+   {
+    "title": "Chamber asks if Irad should go to Bishkek forum; no budget, date or stand size",
+    "url": "https://talasherald.com/news/2026-12-16-chamber-asks-if-irad-should-go-to-bishkek-forum-no-budget-date-or-stan.html",
+    "date": "2026-12-16"
+   },
+   {
+    "title": "Cement output up 24% to 468,000 t; no new kiln line planned for 2027",
+    "url": "https://talasherald.com/news/2026-12-09-cement-output-up-24-to-468-000-t-no-new-kiln-line-planned-for-2027.html",
+    "date": "2026-12-09"
+   },
+   {
+    "title": "142 school psychologists for 555,000 pupils; 26 posts empty, most in districts",
+    "url": "https://talasherald.com/news/2026-12-08-142-school-psychologists-for-555-000-pupils-26-posts-empty-most-in-dis.html",
+    "date": "2026-12-08"
+   },
+   {
+    "title": "Customs expects 4.7bn som, 200m above plan; hauliers pay in queues",
+    "url": "https://talasherald.com/news/2026-11-30-customs-expects-4-7bn-som-200m-above-plan-hauliers-pay-in-queues.html",
+    "date": "2026-11-30"
+   },
+   {
+    "title": "Deputy asks Commission if 260,000 public staff may campaign in 2027",
+    "url": "https://talasherald.com/news/2026-11-28-deputy-asks-commission-if-260-000-public-staff-may-campaign-in-2027.html",
+    "date": "2026-11-28"
+   },
+   {
+    "title": "Lower Naryn registers 71 new firms in nine months, 31 of them in Bazar-Korgon",
+    "url": "https://talasherald.com/news/2026-11-26-lower-naryn-registers-71-new-firms-in-nine-months-31-of-them-in-bazar.html",
+    "date": "2026-11-26"
+   },
+   {
+    "title": "Fuel sales tax up 9% to 468m som on flat prices; Chatkal diesel unrecorded",
+    "url": "https://talasherald.com/news/2026-11-25-fuel-sales-tax-up-9-to-468m-som-on-flat-prices-chatkal-diesel-unrecord.html",
+    "date": "2026-11-25"
+   },
+   {
+    "title": "NurGaz paid 10.9bn som to the budget, a third of 2026 revenue as 2027 draft nears",
+    "url": "https://talasherald.com/news/2026-11-25-nurgaz-paid-10-9bn-som-to-the-budget-a-third-of-2026-revenue-as-2027-d.html",
+    "date": "2026-11-25"
+   },
+   {
+    "title": "Donor cuts Talas hydrology grant 30% to US$420,000; gauges stay, glacier work slows",
+    "url": "https://talasherald.com/news/2026-11-23-donor-cuts-talas-hydrology-grant-30-to-us-420-000-gauges-stay-glacier.html",
+    "date": "2026-11-23"
+   },
+   {
+    "title": "Nurzhan's air needs a source count, a gas date and a refuse figure",
+    "url": "https://talasherald.com/news/2026-11-21-nurzhan-s-air-needs-a-source-count-a-gas-date-and-a-refuse-figure.html",
+    "date": "2026-11-21"
+   },
+   {
+    "title": "Bishkek sets 105bn som for schools; Talas has yet to see its own education chapter",
+    "url": "https://talasherald.com/news/2026-11-19-bishkek-sets-105bn-som-for-schools-talas-has-yet-to-see-its-own-educat.html",
+    "date": "2026-11-19"
+   },
+   {
+    "title": "UK sanctions turn eyes on Kazakh pipes; Irad's crude rides them on Kyrgyz paper",
+    "url": "https://talasherald.com/news/2026-11-18-uk-sanctions-turn-eyes-on-kazakh-pipes-irad-s-crude-rides-them-on-kyrg.html",
+    "date": "2026-11-18"
+   },
+   {
+    "title": "Kyrgyz pay up 29.4% to about 5,330 Iradi som; ISEZ's last average was 3,250",
+    "url": "https://talasherald.com/news/2026-11-17-kyrgyz-pay-up-29-4-to-about-5-330-iradi-som-isez-s-last-average-was-3.html",
+    "date": "2026-11-17"
+   },
+   {
+    "title": "Tashkent drafts 2027 budget on 7% growth; Irad's public pay stays in som at 8.40",
+    "url": "https://talasherald.com/news/2026-11-16-tashkent-drafts-2027-budget-on-7-growth-irad-s-public-pay-stays-in-som.html",
+    "date": "2026-11-16"
+   },
+   {
+    "title": "Teachers asked in June. The 2027 budget should answer them",
+    "url": "https://talasherald.com/news/2026-11-14-teachers-asked-in-june-the-2027-budget-should-answer-them.html",
+    "date": "2026-11-14"
+   },
+   {
+    "title": "Bishkek signs wage indexing; Irad pay stays at 8.40 against a street 11.95",
+    "url": "https://talasherald.com/news/2026-11-13-bishkek-signs-wage-indexing-irad-pay-stays-at-8-40-against-a-street-11.html",
+    "date": "2026-11-13"
+   },
+   {
+    "title": "A halt on farmland conversion needs a count and a date",
+    "url": "https://talasherald.com/news/2026-10-31-a-halt-on-farmland-conversion-needs-a-count-and-a-date.html",
+    "date": "2026-10-31"
+   },
+   {
+    "title": "Farm output hits IS 6.1bn in nine months; volume up 12%, value only 6%",
+    "url": "https://talasherald.com/news/2026-10-29-farm-output-hits-is-6-1bn-in-nine-months-volume-up-12-value-only-6.html",
+    "date": "2026-10-29"
+   },
+   {
+    "title": "Maksat says valley farmland should stop becoming house plots; no rule changed",
+    "url": "https://talasherald.com/news/2026-10-29-maksat-says-valley-farmland-should-stop-becoming-house-plots-no-rule-c.html",
+    "date": "2026-10-29"
+   },
+   {
+    "title": "Kyrgyzstan caps coal for 90 days; Irad's buyers rely on merchants' own prices",
+    "url": "https://talasherald.com/news/2026-10-26-kyrgyzstan-caps-coal-for-90-days-irad-s-buyers-rely-on-merchants-own-p.html",
+    "date": "2026-10-26"
+   },
+   {
+    "title": "Ministry proposes halting potato imports until March as harvest outruns demand",
+    "url": "https://talasherald.com/news/2026-10-05-ministry-proposes-halting-potato-imports-until-march-as-harvest.html",
+    "date": "2026-10-05"
+   },
+   {
+    "title": "Swiss wind orchestra to march down Liberty Boulevard on 18 October",
+    "url": "https://talasherald.com/news/2026-10-03-swiss-wind-orchestra-to-march-down-liberty-boulevard-on-18-october.html",
+    "date": "2026-10-03"
+   }
+  ],
+  "rh.health.iradgov.org": [
+   {
+    "title": "Publish the heart lab's price before the first stent",
+    "url": "https://talasherald.com/news/2026-12-19-publish-the-heart-lab-s-price-before-the-first-stent.html",
+    "date": "2026-12-19"
+   },
+   {
+    "title": "New heart lab has 96 patients waiting; stent co-payment not published",
+    "url": "https://talasherald.com/news/2026-12-19-new-heart-lab-has-96-patients-waiting-stent-co-payment-not-published.html",
+    "date": "2026-12-19"
+   },
+   {
+    "title": "Ministry runs two-hour free HIV test stand at Talas bus station",
+    "url": "https://talasherald.com/news/2026-12-04-ministry-runs-two-hour-free-hiv-test-stand-at-talas-bus-station.html",
+    "date": "2026-12-04"
+   }
+  ],
+  "health.iradgov.org": [
+   {
+    "title": "Publish the heart lab's price before the first stent",
+    "url": "https://talasherald.com/news/2026-12-19-publish-the-heart-lab-s-price-before-the-first-stent.html",
+    "date": "2026-12-19"
+   },
+   {
+    "title": "New heart lab has 96 patients waiting; stent co-payment not published",
+    "url": "https://talasherald.com/news/2026-12-19-new-heart-lab-has-96-patients-waiting-stent-co-payment-not-published.html",
+    "date": "2026-12-19"
+   },
+   {
+    "title": "Ministry runs two-hour free HIV test stand at Talas bus station",
+    "url": "https://talasherald.com/news/2026-12-04-ministry-runs-two-hour-free-hiv-test-stand-at-talas-bus-station.html",
+    "date": "2026-12-04"
+   },
+   {
+    "title": "Iyık Janyl maternity hospital records 6.1 kg boy, 300 g above its 2014 record",
+    "url": "https://talasherald.com/news/2026-12-03-iyk-janyl-maternity-hospital-records-6-1-kg-boy-300-g-above-its-2014-r.html",
+    "date": "2026-12-03"
+   },
+   {
+    "title": "Meningitis notifications fall to 13 from 20; ministry offers no cause",
+    "url": "https://talasherald.com/news/2026-11-28-meningitis-notifications-fall-to-13-from-20-ministry-offers-no-cause.html",
+    "date": "2026-11-28"
+   },
+   {
+    "title": "Deputy asks Commission if 260,000 public staff may campaign in 2027",
+    "url": "https://talasherald.com/news/2026-11-28-deputy-asks-commission-if-260-000-public-staff-may-campaign-in-2027.html",
+    "date": "2026-11-28"
+   },
+   {
+    "title": "Donor adds IS 37.8m for clinics and health posts; list of sites not yet published",
+    "url": "https://talasherald.com/news/2026-11-10-donor-adds-is-37-8m-for-clinics-and-health-posts-list-of-sites-not-yet.html",
+    "date": "2026-11-10"
+   }
+  ],
+  "kopuro.org": [
+   {
+    "title": "41 report losing money to fake work-abroad offers; ministry puts total at 52,000 som",
+    "url": "https://talasherald.com/news/2026-12-19-41-report-losing-money-to-fake-work-abroad-offers-ministry-puts-total.html",
+    "date": "2026-12-19"
+   },
+   {
+    "title": "Customs finds opioids in 41 postal packets this year, against 27 in 2025",
+    "url": "https://talasherald.com/news/2026-12-12-customs-finds-opioids-in-41-postal-packets-this-year-against-27-in-202.html",
+    "date": "2026-12-12"
+   },
+   {
+    "title": "Talas women's shelter has four entrance steps, no ramp and a voice-only hotline",
+    "url": "https://talasherald.com/news/2026-12-08-talas-women-s-shelter-has-four-entrance-steps-no-ramp-and-a-voice-only.html",
+    "date": "2026-12-08"
+   },
+   {
+    "title": "Ministry runs two-hour free HIV test stand at Talas bus station",
+    "url": "https://talasherald.com/news/2026-12-04-ministry-runs-two-hour-free-hiv-test-stand-at-talas-bus-station.html",
+    "date": "2026-12-04"
+   },
+   {
+    "title": "Meningitis notifications fall to 13 from 20; ministry offers no cause",
+    "url": "https://talasherald.com/news/2026-11-28-meningitis-notifications-fall-to-13-from-20-ministry-offers-no-cause.html",
+    "date": "2026-11-28"
+   },
+   {
+    "title": "A comic apologises to Kazakhstan; Irad has waited since 1993 for no apology",
+    "url": "https://talasherald.com/news/2026-11-05-a-comic-apologises-to-kazakhstan-irad-has-waited-since-1993-for-no-apo.html",
+    "date": "2026-11-05"
+   }
+  ],
+  "iradgov.org": [
+   {
+    "title": "Ministry of Economy side wins civil service futsal title, beating Mejlis staff 4–2",
+    "url": "https://talasherald.com/news/2026-12-18-ministry-of-economy-side-wins-civil-service-futsal-title-beating-mejli.html",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "Central Asian power demand to rise 27% by 2030; Irad is not in the planning",
+    "url": "https://talasherald.com/news/2026-11-03-central-asian-power-demand-to-rise-27-by-2030-irad-is-not-in-the-plann.html",
+    "date": "2026-11-03"
+   }
+  ],
+  "jandarm.iradgov.org": [
+   {
+    "title": "Ministry of Economy side wins civil service futsal title, beating Mejlis staff 4–2",
+    "url": "https://talasherald.com/news/2026-12-18-ministry-of-economy-side-wins-civil-service-futsal-title-beating-mejli.html",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "Truckers: 9-hour waits at Chu Gate, loads opened twice; Customs to report in January",
+    "url": "https://talasherald.com/news/2026-12-14-truckers-9-hour-waits-at-chu-gate-loads-opened-twice-customs-to-report.html",
+    "date": "2026-12-14"
+   },
+   {
+    "title": "Bishkek links haulage e-permits with six countries; Irad's lorries, on Kyrgyz paper, have none",
+    "url": "https://talasherald.com/news/2026-11-12-bishkek-links-haulage-e-permits-with-six-countries-irad-s-lorries-on-k.html",
+    "date": "2026-11-12"
+   },
+   {
+    "title": "Bishkek's 327 km fence is done; Irad's Kyrgyz frontier has no fence and no agreement",
+    "url": "https://talasherald.com/news/2026-11-02-bishkek-s-327-km-fence-is-done-irad-s-kyrgyz-frontier-has-no-fence-and.html",
+    "date": "2026-11-02"
+   },
+   {
+    "title": "TSU dates Bronze Age site near Kara-Suu rock art to 1500–1200 BCE, tentatively",
+    "url": "https://talasherald.com/news/2026-10-30-tsu-dates-bronze-age-site-near-kara-suu-rock-art-to-15001200-bce-tenta.html",
+    "date": "2026-10-30"
+   },
+   {
+    "title": "Kyrgyz fish plant opens near Bishkek with 3,000-tonne capacity",
+    "url": "https://talasherald.com/news/2026-10-17-kyrgyz-fish-plant-opens-near-bishkek-with-3-000-tonne-capacity.html",
+    "date": "2026-10-17"
+   },
+   {
+    "title": "Komuz contest is open to highland players, if they can get travel permits",
+    "url": "https://talasherald.com/news/2026-10-08-komuz-contest-is-open-to-highland-players-if-they-can-get-travel.html",
+    "date": "2026-10-08"
+   }
+  ],
+  "iradleague.com": [
+   {
+    "title": "Ministry of Economy side wins civil service futsal title, beating Mejlis staff 4–2",
+    "url": "https://talasherald.com/news/2026-12-18-ministry-of-economy-side-wins-civil-service-futsal-title-beating-mejli.html",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "Neftchi win title by a point, 63 to 62, as Naryn go down",
+    "url": "https://talasherald.com/news/2026-11-04-neftchi-win-title-by-a-point-63-to-62-as-naryn-go-down.html",
+    "date": "2026-11-04"
+   },
+   {
+    "title": "FFI fines Naryn Tash-Kömür IS 25,000 over unequipped medical room",
+    "url": "https://talasherald.com/news/2026-09-29-ffi-fines-naryn-tash-komur-is-25-000-over-unequipped-medical-room.html",
+    "date": "2026-09-29"
    }
   ],
   "post.iradgov.org": [
@@ -1441,18 +1510,6 @@
     "title": "Ministry proposes halting potato imports until March as harvest outruns demand",
     "url": "https://talasherald.com/news/2026-10-05-ministry-proposes-halting-potato-imports-until-march-as-harvest.html",
     "date": "2026-10-05"
-   }
-  ],
-  "talas-sut.com": [
-   {
-    "title": "Chamber asks if Irad should go to Bishkek forum; no budget, date or stand size",
-    "url": "https://talasherald.com/news/2026-12-16-chamber-asks-if-irad-should-go-to-bishkek-forum-no-budget-date-or-stan.html",
-    "date": "2026-12-16"
-   },
-   {
-    "title": "Ministry lists 24 small farm processing lines for 2027, with no total cost given",
-    "url": "https://talasherald.com/news/2026-12-09-ministry-lists-24-small-farm-processing-lines-for-2027-with-no-total-c.html",
-    "date": "2026-12-09"
    }
   ],
   "resources.iradgov.org": [
@@ -2066,13 +2123,6 @@
     "title": "Central Asian power demand to rise 27% by 2030; Irad is not in the planning",
     "url": "https://talasherald.com/news/2026-11-03-central-asian-power-demand-to-rise-27-by-2030-irad-is-not-in-the-plann.html",
     "date": "2026-11-03"
-   }
-  ],
-  "railways.iradgov.org": [
-   {
-    "title": "21.4m som Sary-Bulak spur tender closes; railway silent on 2027 tonnage",
-    "url": "https://talasherald.com/news/2026-11-26-21-4m-som-sary-bulak-spur-tender-closes-railway-silent-on-2027-tonnage.html",
-    "date": "2026-11-26"
    }
   ],
   "archives.iradgov.org": [
