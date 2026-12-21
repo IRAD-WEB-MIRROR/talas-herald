@@ -1,0 +1,66 @@
+{
+  "slug": "2026-12-22-draft-map-splits-besh-tash-park-into-three-zones-no-cost-fee-or-print",
+  "kind": "story",
+  "headline": "Draft map splits Besh-Tash park into three zones; no cost, fee or print date given",
+  "dek": "The Ministry of Natural Resources wants comment before summer 2027, but has not said who will pay for signs or how the quiet zone will be policed.",
+  "dateline": "TALAS",
+  "section": "News",
+  "byline": "Nadia Osmonalieva",
+  "tags": [
+    "Besh-Tash",
+    "Ministry of Natural Resources",
+    "national parks",
+    "tourism",
+    "Chatkal road"
+  ],
+  "paragraphs": [
+    "The Ministry of Natural Resources on Sunday showed guides and district officials in Talas a draft map that divides Besh-Tash National Park into visitor zones: open trails and camps, a quiet zone in the upper valley, and ground closed to walkers. The map is for consultation before the summer 2027 season. The ministry said it changes no rule or fee.",
+    "The ministry gave no budget for the exercise, no printing date for the map and no estimate of what signs, marker posts or extra ranger patrols would cost. Besh-Tash's protected core covers about 11,000 hectares of the park's 32,400.",
+    "Asylbek Toktomushev, director of the Forestry and Protected Areas Service, told the meeting that the quiet zone follows the upper-valley ground where rangers mapped hand-dug sites on 15 December. IradOne reported on 15 December that satellite images showed 1.4 hectares of turned ground in the buffer zone, and the government said in a statement on Wednesday that the ministry had compared the images with rangers' notes and marked three disturbed patches. The ministry has said no licence for digging exists in the park.",
+    "\"The quiet zone is drawn where the ground is most disturbed and the stream is most exposed,\" Mr Toktomushev said. Asked how it would be enforced, he said patrol patterns would be set once the routes are fixed. He did not say whether the service would add rangers. Heritage Protection Service director Navruz Khudoiberdiev, who was consulted on trail routes, said any path near hand-dug ground must be checked on site before it is opened.",
+    "Minister Chingiz Asanov, presenting the draft, called it \"a basis for discussion, not a decision\". The ministry says routes will be settled in spring, after the Chatkal and Kök-Bel passes reopen; both are closed by snow.",
+    "The map also shows where the ISEZ side of the Chatkal road and the Kök-Bel road ends and clan permits begin. The Chatkal Highlands and the Kyrgyz Range pastures are tribal land. On the Chatkal road the change comes beyond the Qara-Chik Border Checkpoint; on the Kök-Bel road it comes at the Toguz-Bulak crossing.",
+    "Erjan Seitkazy, president of the Irad Guides' Association, welcomed the planning but asked the ministry to publish the routes and permit points early. \"A guide has to quote a client a price and a day months ahead,\" he said. \"If the quiet zone moves in May, the bookings are already made.\"",
+    "Bakyt Joroev, who brings foreign trekkers in from Bishkek on clan permits, said the permit point on the map should state who issues the paper and what it costs. \"At present I learn it from the clan, trip by trip,\" he said. \"If the map shows the line, it should also show whom to ask.\"",
+    "The ministry did not say who would pay for signs on ground that lies partly outside the ISEZ, or whether the clans, whose permits the map mentions, were consulted. Guides and district officials have been asked to send written comments; no closing date was announced, and none has been set for the final map."
+  ],
+  "pull_quote": "If the map shows the line, it should also show whom to ask.",
+  "pull_quote_by": "Bakyt Joroev",
+  "people_quoted": [
+    {
+      "name": "Asylbek Toktomushev",
+      "role": "Director, Forestry and Protected Areas Service",
+      "canon": true
+    },
+    {
+      "name": "Navruz Khudoiberdiev",
+      "role": "Director, Heritage Protection Service",
+      "canon": true
+    },
+    {
+      "name": "Chingiz Asanov",
+      "role": "Minister of Natural Resources",
+      "canon": true
+    },
+    {
+      "name": "Erjan Seitkazy",
+      "role": "President, Irad Guides' Association",
+      "canon": true
+    },
+    {
+      "name": "Bakyt Joroev",
+      "role": "Horse-trek guide on clan permits",
+      "canon": true
+    }
+  ],
+  "image": "photos/besh-tash-lake.jpg",
+  "published": "2026-12-22T05:42+06:00",
+  "cites": [
+    {
+      "paper": "IradOne",
+      "headline": "Satellite Images Show 1.4 Hectares of Turned Ground in Besh-Tash Buffer Zone",
+      "url": "https://iradone.com/news/2026-12-15-satellite-images-show-1-4-hectares-of-turned-ground-in-besh-tash-buffe.html",
+      "date": "2026-12-15"
+    }
+  ]
+}
