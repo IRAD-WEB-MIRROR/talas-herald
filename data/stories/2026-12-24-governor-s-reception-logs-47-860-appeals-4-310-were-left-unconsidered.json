@@ -1,0 +1,53 @@
+{
+  "slug": "2026-12-24-governor-s-reception-logs-47-860-appeals-4-310-were-left-unconsidered",
+  "kind": "story",
+  "headline": "Governor's reception logs 47,860 appeals; 4,310 were left unconsidered",
+  "dek": "Two in three got a reply on time and 31% of those judged on their merits were granted, but no figures by subject, district or cost have been published.",
+  "dateline": "TALAS",
+  "section": "News",
+  "byline": "Erkin Bolot uulu",
+  "tags": [
+    "appeals",
+    "Public Reception",
+    "e-Irad",
+    "Governor's office",
+    "heating",
+    "passports"
+  ],
+  "paragraphs": [
+    "The Public Reception of the Office of the Governor received 47,860 citizens' appeals between 1 January and 15 December 2026, according to the year-end count the Department of Public Information published on Monday. Of those, 68% were answered inside the deadline and, in 31% of the appeals judged on their merits, the request was granted in whole or in part.",
+    "The total is the 38,412 appeals that came by post and in person up to 30 September, plus 9,448 since. Of the later group, 5,230 arrived through the online reception on e-Irad, which opened on 1 October. That leaves 4,218 on paper or at the counter in 76 days, about 56 a day, against roughly 141 a day in the first nine months. The department did not say whether people moved online or simply wrote less.",
+    "The five largest subjects were housing and the Talas housing list, heating and utility bills, pensions and allowances, passport and residence queues, and water supply. Appeals from the six districts made up 44% of the total, or about 21,000. The department said pay indexing to the street rate rose sharply in teachers' and nurses' letters in the autumn, but gave no count. IradOne reported the totals on Wednesday.",
+    "Meerim Kenzhebaeva, the department's spokeswoman, said the count showed the reception working. \"An appeal is answered in writing, with reasons, whether or not the answer is yes,\" she said. The press office is run by the department under Secretary of Public Information Burulai Akylova.",
+    "Three terms in the release need a definition. Under the Directive on Appeals of Citizens, an appeal is answered within 30 days, or 15 if no inquiry is needed, with one extension of 30 days. A reply that arrives in time counts as \"answered\" whether it grants the request or refuses it. Ms Kenzhebaeva did not say whether a reply sent after an extension counts as in time, or whether the 68% is of all appeals or only those considered. If it is of all 47,860, about 15,300 were not answered on time.",
+    "The 4,310 \"unconsidered\" appeals are the anonymous ones, which the directive says are not examined, and repeats, which it also leaves unconsidered. That is about 9% of the total. The department counted them separately and did not give the split between the two kinds, nor say whether they are inside the 47,860. The number judged on their merits was not published, so the 31% cannot be turned into a count of granted requests.",
+    "A reply is not the same as relief, said Dr Aruuke Jakypova, a political scientist at the TSU Institute of Sociology. \"A 68% figure tells you how fast the office writes back. It does not tell you what changed in anyone's flat, pension or pay packet,\" she said. She asked for the 31% to be shown by subject, since a granted housing-list correction and a granted heating complaint are different things.",
+    "One nurse at the Regional Hospital, who gave her name as Gulsara Temir kyzy, wrote in October asking for her pay to be indexed to the street rate. Her reply came on the 29th day. It said wages are \"set in som and paid in som\", which is the Ministry of Economy's public line. She counts it as answered, not granted. Asked about passport queues, one of the top five subjects, the Passport and Residence Service under Director Asel Akmatalieva had not replied by deadline.",
+    "The Herald has asked the department in writing for the totals by subject and by district, the staff and running cost of the Public Reception, and the number of appeals that reached a named official. The department gave no date for a fuller report."
+  ],
+  "pull_quote": "A 68% figure tells you how fast the office writes back. It does not tell you what changed in anyone's flat, pension or pay packet.",
+  "pull_quote_by": "Dr Aruuke Jakypova",
+  "people_quoted": [
+    {
+      "name": "Meerim Kenzhebaeva",
+      "role": "Spokeswoman, Department of Public Information",
+      "canon": true
+    },
+    {
+      "name": "Aruuke Jakypova",
+      "role": "Political scientist, TSU Institute of Sociology",
+      "canon": true
+    },
+    {
+      "name": "Gulsara Temir kyzy",
+      "role": "Nurse, Regional Hospital, Talas",
+      "canon": false
+    }
+  ],
+  "image": "photos/apartment-blocks.jpg",
+  "published": "2026-12-24T05:41+06:00",
+  "iradone": {
+    "headline": "Governor's Public Reception Logs 47,860 Appeals in 2026, Two in Three Answered on Time",
+    "slug": "2026-12-23-governor-s-public-reception-logs-47-860-appeals-in-2026-two-in-three-a"
+  }
+}

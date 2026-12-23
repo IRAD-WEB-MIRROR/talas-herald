@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-24-iradenergo-plans-0-91-3-twh-of-net-power-exports-in-2027-no-price-give",
+  "kind": "story",
+  "headline": "Iradenergo plans 0.9–1.3 TWh of net power exports in 2027; no price given",
+  "dek": "The range sits in the lower half of recent years' band, and the utility names no reserve floor for Toktogul or a buyer-by-buyer volume.",
+  "dateline": "TALAS",
+  "section": "Business",
+  "byline": "Olga Fedorenko",
+  "tags": [
+    "Iradenergo",
+    "Toktogul",
+    "power exports",
+    "Naryn Protocol",
+    "electricity demand"
+  ],
+  "paragraphs": [
+    "Iradenergo and the Department of Energy gave a first planning range for 2027 net electricity exports of 0.9 to 1.3 terawatt-hours at a briefing in Talas on Monday 21 December. Net exports have run between 0.8 and 1.6 TWh a year since 2010, depending on the water year, so the new range sits in the lower half of that band.",
+    "The utility attached two conditions: how far the Toktogul reservoir falls by April, and how much water arrives in the spring. On the day of the briefing the reservoir held 13.80 cubic kilometres of its 19 (72.6 per cent) and was falling. The figures published today put it at 13.59 km³, 71.5 per cent full, down 64 million cubic metres in a day.",
+    "Domestic demand is the other half of the sum. Iradenergo says consumption in the Irad Special Economic Zone has risen by about a quarter in three years. The winter peak reached 1,512 MW on 14 January 2026, and every megawatt-hour used at home and every cubic metre held back for it leaves less to sell. \"This is a plan, not a promise,\" said Vladislav Ten, the company's spokesman. \"The water decides, and the water is not known until April.\"",
+    "Sofya Kuznetsova, Director of Energy, said the final export schedule waits for the renewal of the Naryn Water and Power Protocol in 2027, when the joint technical commission, on which the clans hold an equal seat and must consent to each five-year schedule, sets the drawdown rules. \"Demand has grown faster than the reservoir has,\" she said. Winter deliveries to the Uzbek and Kazakh grid operators continue on the contract schedule, she said, and volumes for the winter are unchanged.",
+    "What the briefing left out is substantial. No 2027 export price was given; the contracts are paid in dollars into the Talasbank escrow, and the utility said prices have not been published. No volume was given for each buyer. Asked whether Iradenergo has a minimum level below which Toktogul will not be drawn, Mr Ten said the limits belong to the commission's schedule and declined to name a figure ahead of the renewal. He said no change to household or commercial tariffs has been announced. Households pay 0.32 som per kWh under Department of Energy order No. 41-T, in force since 1 January 2025.",
+    "Dr Bermet Asylova, a TSU hydrologist, said the width of the range is itself the message. \"A spread of 0.4 TWh is honest,\" she said. \"It is roughly what one dry April or one wet one does to the reservoir.\" The inflow depends on the winter snow on the high catchments and on how fast it melts, she said, and neither can be read reliably in December.",
+    "Who bears a poor spring is the question the plan does not answer. Export income supplies about 12 per cent of the ISEZ budget revenue, and the 2026 deficit of 2.5 billion som was covered from the Toktogul export escrow reserve at Talasbank. The clans' guaranteed minimum share of Toktogul export revenue is paid under an annex to the 2009 protocol that has never been published. Prof. Raisa Akmatova, an economist at TSU, said a shortfall would reach the budget, the clans' share and the reserve before it reached any household. \"Until the price and the floor are published,\" she said, \"nobody outside the utility can tell which of them takes the cut.\"",
+    "The 2027 Naryn renewal and the Mejlis budget debate are the next dates that matter. Iradenergo has said it will revise the range once the commission's schedule is agreed and again after the April low, but it has given no date for either."
+  ],
+  "pull_quote": "This is a plan, not a promise. The water decides, and the water is not known until April.",
+  "pull_quote_by": "Vladislav Ten, Iradenergo spokesman",
+  "people_quoted": [
+    {
+      "name": "Vladislav Ten",
+      "role": "Spokesman, Iradenergo",
+      "canon": true
+    },
+    {
+      "name": "Sofya Kuznetsova",
+      "role": "Director of Energy",
+      "canon": true
+    },
+    {
+      "name": "Bermet Asylova",
+      "role": "Hydrologist, Talas State University",
+      "canon": true
+    },
+    {
+      "name": "Raisa Akmatova",
+      "role": "Professor of economics, Talas State University",
+      "canon": true
+    }
+  ],
+  "image": "photos/toktogul-dam.jpg",
+  "published": "2026-12-24T05:32+06:00"
+}
