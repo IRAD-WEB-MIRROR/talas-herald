@@ -1,0 +1,73 @@
+{
+  "slug": "2026-12-26-railway-plans-6-5m-tonnes-of-freight-in-2027-no-cost-for-yard-engines",
+  "kind": "story",
+  "headline": "Railway plans 6.5m tonnes of freight in 2027; no cost for yard, engines or spur",
+  "dek": "Irad Temir Jolu expects to close 2026 on 5.8 million tonnes, but the extra 0.7 million depends on a depot yard, Kazakh exchange windows and a spur with no date.",
+  "dateline": "NURZHAN",
+  "section": "Business",
+  "byline": "Olga Fedorenko",
+  "tags": [
+    "Irad Temir Jolu",
+    "freight",
+    "Nurzhan Rail Freight Depot",
+    "Sary-Bulak",
+    "2027 budget",
+    "Ministry of Transport"
+  ],
+  "paragraphs": [
+    "Irad Temir Jolu has told the Ministry of Transport it is planning for about 6.5 million tonnes of freight in 2027, roughly 12% more than the 5.8 million tonnes it expects to carry in 2026. The railway has published no cost for the yard works, no count of locomotives it needs and no date for the Sary-Bulak spur, on which part of the increase depends.",
+    "The railway's spokesman, Erkinbek Nuraliev, said the plan rests on three things: more room at the Nurzhan Rail Freight Depot, the main yard about 4 km north-east of the city centre; longer exchange windows with the Kazakh railway at the Nurzhan rail border station and the Talas North Terminal; and fewer wagons left standing for want of a serviceable locomotive. \"This is a planning figure, not a promise,\" Mr Nuraliev said. Snow lay on the depot tracks today, and trains are running to the winter timetable.",
+    "The plan also assumes that up to eight farm freight points, which ministries and the railway have been studying since 18 December, will feed grain and beet traffic into the depot, and that the Sary-Bulak spur is back in use by spring. IradOne reported on the farm points on Sunday, and the government said in a statement the same day that the study was under way. The Irad Times, whose website Attelkom has blocked since 15 October, reported on Thursday that no paper says who would run the points. The Nurzhan weekly Vecherniy Nurzhan reported on Friday that the depot is meant to be their main yard.",
+    "Transport Minister Oleg Rudenko (see *Who's Who in Irad*), in office since 2018, said the ministry will ask the Mejlis budget committee for the yard and locomotive lines in the 2027 budget. The ministry has not given the sum. The railway's own annual report gives traffic figures but no full accounts, so the cost of the plan cannot be checked against its books.",
+    "The 2026 outturn is a forecast, and 6.5 million tonnes would be about 18% above the 5.5 million the railway carried in 2023. The railway reported then that it had about 30 main-line locomotives on its books and fewer than 20 serviceable. It has given no newer count, and the heavy repairs that would raise the serviceable number are done in Kazakhstan.",
+    "Prof. Raisa Akmatova, an economist at Talas State University, said the figure is credible only if the bottlenecks are priced. \"A yard that cannot hold more wagons turns extra freight into longer waits, not more tonnes,\" she said. \"Until we see a cost and a date for each of the three limits, 6.5 million is a hope with a decimal point.\"",
+    "Stanislav Pak, a freight forwarder who books wagons at the Nurzhan depot, said the exchange windows matter more to his clients than the yard. \"If the Kazakh side keeps the same hours, we will fill the windows and still have loaded wagons standing at the border,\" he said. The railway's plan sets out longer windows as an aim. It does not say whether the Kazakh railway has agreed to them, and the Herald has not seen the Kazakh railway's own 2027 arrangements.",
+    "The Sary-Bulak spur, about 39 km long and serving the antimony works, has been idle since the works stopped. The railway has said it inspected the line in early November but has not given a date for traffic to resume. Asked what happens to the 6.5 million target if the windows stay tight or the spur stays shut, Mr Nuraliev said the figure would be revised in the railway's mid-year review. The budget committee's hearings on the 2027 transport lines are the first point at which any cost could become public."
+  ],
+  "pull_quote": "This is a planning figure, not a promise",
+  "pull_quote_by": "Erkinbek Nuraliev",
+  "people_quoted": [
+    {
+      "name": "Erkinbek Nuraliev",
+      "role": "Spokesman, Irad Temir Jolu",
+      "canon": true
+    },
+    {
+      "name": "Oleg Rudenko",
+      "role": "Minister of Transport",
+      "canon": true
+    },
+    {
+      "name": "Raisa Akmatova",
+      "role": "Professor of economics, Talas State University",
+      "canon": true
+    },
+    {
+      "name": "Stanislav Pak",
+      "role": "Freight forwarder, Nurzhan Rail Freight Depot",
+      "canon": false
+    }
+  ],
+  "image": "photos/freight-yard.jpg",
+  "published": "2026-12-26T05:33+06:00",
+  "cites": [
+    {
+      "paper": "IradOne",
+      "headline": "Ministries and Railway Study Up to Eight Farm Freight Points for 2027",
+      "url": "https://iradone.com/news/2026-12-20-ministries-and-railway-study-up-to-eight-farm-freight-points-for-2027.html",
+      "date": "2026-12-20"
+    },
+    {
+      "paper": "Irad Times",
+      "headline": "Eight farm freight points are on a list, but no paper says who would run them or why it leans on an unopened rail spur",
+      "url": "https://iradtimes.com/2026/12/eight-farm-freight-points-are-on-a-list-but-no-paper-says-who-would-ru.html",
+      "date": "2026-12-24"
+    },
+    {
+      "paper": "Vecherniy Nurzhan",
+      "headline": "Up to eight farm freight points in 2027, with the Nurzhan freight depot as the main yard",
+      "url": "https://vnurzhan.com/en/news/punkty-sbora-gruzov-nurzhanskoe-depo.html",
+      "date": "2026-12-25"
+    }
+  ]
+}
