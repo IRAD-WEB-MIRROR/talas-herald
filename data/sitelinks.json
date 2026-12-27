@@ -1,6 +1,149 @@
 {
  "outlet": "The Talas Herald",
  "sites": {
+  "railways.iradgov.org": [
+   {
+    "title": "Railway: wagons spent 31 hours at Nurzhan frontier in November; no room for lorry loads",
+    "url": "https://talasherald.com/news/2026-12-28-railway-wagons-spent-31-hours-at-nurzhan-frontier-in-november-no-room.html",
+    "date": "2026-12-28"
+   },
+   {
+    "title": "Railway plans 6.5m tonnes of freight in 2027; no cost for yard, engines or spur",
+    "url": "https://talasherald.com/news/2026-12-26-railway-plans-6-5m-tonnes-of-freight-in-2027-no-cost-for-yard-engines.html",
+    "date": "2026-12-26"
+   },
+   {
+    "title": "Civic Union opens Nurzhan office; no candidate, running mate or programme named",
+    "url": "https://talasherald.com/news/2026-12-25-civic-union-opens-nurzhan-office-no-candidate-running-mate-or-programm.html",
+    "date": "2026-12-25"
+   },
+   {
+    "title": "Up to eight farm freight points listed for 2027; no cost, operator or site chosen",
+    "url": "https://talasherald.com/news/2026-12-21-up-to-eight-farm-freight-points-listed-for-2027-no-cost-operator-or-si.html",
+    "date": "2026-12-21"
+   },
+   {
+    "title": "21.4m som Sary-Bulak spur tender closes; railway silent on 2027 tonnage",
+    "url": "https://talasherald.com/news/2026-11-26-21-4m-som-sary-bulak-spur-tender-closes-railway-silent-on-2027-tonnage.html",
+    "date": "2026-11-26"
+   }
+  ],
+  "customs.iradgov.org": [
+   {
+    "title": "Railway: wagons spent 31 hours at Nurzhan frontier in November; no room for lorry loads",
+    "url": "https://talasherald.com/news/2026-12-28-railway-wagons-spent-31-hours-at-nurzhan-frontier-in-november-no-room.html",
+    "date": "2026-12-28"
+   },
+   {
+    "title": "Chamber asks if Irad should go to Bishkek forum; no budget, date or stand size",
+    "url": "https://talasherald.com/news/2026-12-16-chamber-asks-if-irad-should-go-to-bishkek-forum-no-budget-date-or-stan.html",
+    "date": "2026-12-16"
+   },
+   {
+    "title": "Truckers: 9-hour waits at Chu Gate, loads opened twice; Customs to report in January",
+    "url": "https://talasherald.com/news/2026-12-14-truckers-9-hour-waits-at-chu-gate-loads-opened-twice-customs-to-report.html",
+    "date": "2026-12-14"
+   },
+   {
+    "title": "Customs issues one-page guide for paused certificates; 14 consignments held in 2026",
+    "url": "https://talasherald.com/news/2026-12-14-customs-issues-one-page-guide-for-paused-certificates-14-consignments.html",
+    "date": "2026-12-14"
+   },
+   {
+    "title": "Customs finds opioids in 41 postal packets this year, against 27 in 2025",
+    "url": "https://talasherald.com/news/2026-12-12-customs-finds-opioids-in-41-postal-packets-this-year-against-27-in-202.html",
+    "date": "2026-12-12"
+   },
+   {
+    "title": "Traders say Chinese parcels at 41.65 som a kilo are undercutting bazaar suppliers",
+    "url": "https://talasherald.com/news/2026-12-10-traders-say-chinese-parcels-at-41-65-som-a-kilo-are-undercutting-bazaa.html",
+    "date": "2026-12-10"
+   },
+   {
+    "title": "Customs hosts China trade office; no figures given, nothing signed",
+    "url": "https://talasherald.com/news/2026-12-10-customs-hosts-china-trade-office-no-figures-given-nothing-signed.html",
+    "date": "2026-12-10"
+   },
+   {
+    "title": "Cement output up 24% to 468,000 t; no new kiln line planned for 2027",
+    "url": "https://talasherald.com/news/2026-12-09-cement-output-up-24-to-468-000-t-no-new-kiln-line-planned-for-2027.html",
+    "date": "2026-12-09"
+   },
+   {
+    "title": "Customs expects 4.7bn som, 200m above plan; hauliers pay in queues",
+    "url": "https://talasherald.com/news/2026-11-30-customs-expects-4-7bn-som-200m-above-plan-hauliers-pay-in-queues.html",
+    "date": "2026-11-30"
+   },
+   {
+    "title": "Bishkek links haulage e-permits with six countries; Irad's lorries, on Kyrgyz paper, have none",
+    "url": "https://talasherald.com/news/2026-11-12-bishkek-links-haulage-e-permits-with-six-countries-irad-s-lorries-on-k.html",
+    "date": "2026-11-12"
+   },
+   {
+    "title": "Kazakh-Chinese driverless truck trials leave Irad's hauliers outside the planning",
+    "url": "https://talasherald.com/news/2026-10-28-kazakh-chinese-driverless-truck-trials-leave-irad-s-hauliers-outside-t.html",
+    "date": "2026-10-28"
+   },
+   {
+    "title": "Customs roadmap with Kazakhstan puts scanner costs on ISEZ budget and carriers",
+    "url": "https://talasherald.com/news/2026-10-13-customs-roadmap-with-kazakhstan-puts-scanner-costs-on-isez-budget-and.html",
+    "date": "2026-10-13"
+   },
+   {
+    "title": "Ministry proposes halting potato imports until March as harvest outruns demand",
+    "url": "https://talasherald.com/news/2026-10-05-ministry-proposes-halting-potato-imports-until-march-as-harvest.html",
+    "date": "2026-10-05"
+   }
+  ],
+  "talas.iradgov.org": [
+   {
+    "title": "Frost-night taxi asks reach 25–30 som; City Hall seeks posted fares, sets no cap",
+    "url": "https://talasherald.com/news/2026-12-28-frost-night-taxi-asks-reach-2530-som-city-hall-seeks-posted-fares-sets.html",
+    "date": "2026-12-28"
+   },
+   {
+    "title": "6,100 families wait for city flats; the 495-flat Alma-Bak complex is private",
+    "url": "https://talasherald.com/news/2026-12-21-6-100-families-wait-for-city-flats-the-495-flat-alma-bak-complex-is-pr.html",
+    "date": "2026-12-21"
+   },
+   {
+    "title": "Ministry of Economy side wins civil service futsal title, beating Mejlis staff 4–2",
+    "url": "https://talasherald.com/news/2026-12-18-ministry-of-economy-side-wins-civil-service-futsal-title-beating-mejli.html",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "Film festival plans Old City courtyards for 2027; no budget or venue list yet",
+    "url": "https://talasherald.com/news/2026-12-01-film-festival-plans-old-city-courtyards-for-2027-no-budget-or-venue-li.html",
+    "date": "2026-12-01"
+   }
+  ],
+  "talasherald.com": [
+   {
+    "title": "Frost-night taxi asks reach 25–30 som; City Hall seeks posted fares, sets no cap",
+    "url": "https://talasherald.com/news/2026-12-28-frost-night-taxi-asks-reach-2530-som-city-hall-seeks-posted-fares-sets.html",
+    "date": "2026-12-28"
+   },
+   {
+    "title": "Railway plans 6.5m tonnes of freight in 2027; no cost for yard, engines or spur",
+    "url": "https://talasherald.com/news/2026-12-26-railway-plans-6-5m-tonnes-of-freight-in-2027-no-cost-for-yard-engines.html",
+    "date": "2026-12-26"
+   },
+   {
+    "title": "Cement output up 24% to 468,000 t; no new kiln line planned for 2027",
+    "url": "https://talasherald.com/news/2026-12-09-cement-output-up-24-to-468-000-t-no-new-kiln-line-planned-for-2027.html",
+    "date": "2026-12-09"
+   },
+   {
+    "title": "Fuel sales tax up 9% to 468m som on flat prices; Chatkal diesel unrecorded",
+    "url": "https://talasherald.com/news/2026-11-25-fuel-sales-tax-up-9-to-468m-som-on-flat-prices-chatkal-diesel-unrecord.html",
+    "date": "2026-11-25"
+   },
+   {
+    "title": "Grain harvest closes at 486,300 tonnes; stores full, prices low, diesel not",
+    "url": "https://talasherald.com/news/2026-11-24-grain-harvest-closes-at-486-300-tonnes-stores-full-prices-low-diesel-n.html",
+    "date": "2026-11-24"
+   }
+  ],
   "economy.iradgov.org": [
    {
     "title": "A price watch must include the goods that have moved",
@@ -409,28 +552,6 @@
     "date": "2026-10-14"
    }
   ],
-  "railways.iradgov.org": [
-   {
-    "title": "Railway plans 6.5m tonnes of freight in 2027; no cost for yard, engines or spur",
-    "url": "https://talasherald.com/news/2026-12-26-railway-plans-6-5m-tonnes-of-freight-in-2027-no-cost-for-yard-engines.html",
-    "date": "2026-12-26"
-   },
-   {
-    "title": "Civic Union opens Nurzhan office; no candidate, running mate or programme named",
-    "url": "https://talasherald.com/news/2026-12-25-civic-union-opens-nurzhan-office-no-candidate-running-mate-or-programm.html",
-    "date": "2026-12-25"
-   },
-   {
-    "title": "Up to eight farm freight points listed for 2027; no cost, operator or site chosen",
-    "url": "https://talasherald.com/news/2026-12-21-up-to-eight-farm-freight-points-listed-for-2027-no-cost-operator-or-si.html",
-    "date": "2026-12-21"
-   },
-   {
-    "title": "21.4m som Sary-Bulak spur tender closes; railway silent on 2027 tonnage",
-    "url": "https://talasherald.com/news/2026-11-26-21-4m-som-sary-bulak-spur-tender-closes-railway-silent-on-2027-tonnage.html",
-    "date": "2026-11-26"
-   }
-  ],
   "attelkom.net": [
    {
     "title": "Railway plans 6.5m tonnes of freight in 2027; no cost for yard, engines or spur",
@@ -496,28 +617,6 @@
     "title": "FFI fines Naryn Tash-Kömür IS 25,000 over unequipped medical room",
     "url": "https://talasherald.com/news/2026-09-29-ffi-fines-naryn-tash-komur-is-25-000-over-unequipped-medical-room.html",
     "date": "2026-09-29"
-   }
-  ],
-  "talasherald.com": [
-   {
-    "title": "Railway plans 6.5m tonnes of freight in 2027; no cost for yard, engines or spur",
-    "url": "https://talasherald.com/news/2026-12-26-railway-plans-6-5m-tonnes-of-freight-in-2027-no-cost-for-yard-engines.html",
-    "date": "2026-12-26"
-   },
-   {
-    "title": "Cement output up 24% to 468,000 t; no new kiln line planned for 2027",
-    "url": "https://talasherald.com/news/2026-12-09-cement-output-up-24-to-468-000-t-no-new-kiln-line-planned-for-2027.html",
-    "date": "2026-12-09"
-   },
-   {
-    "title": "Fuel sales tax up 9% to 468m som on flat prices; Chatkal diesel unrecorded",
-    "url": "https://talasherald.com/news/2026-11-25-fuel-sales-tax-up-9-to-468m-som-on-flat-prices-chatkal-diesel-unrecord.html",
-    "date": "2026-11-25"
-   },
-   {
-    "title": "Grain harvest closes at 486,300 tonnes; stores full, prices low, diesel not",
-    "url": "https://talasherald.com/news/2026-11-24-grain-harvest-closes-at-486-300-tonnes-stores-full-prices-low-diesel-n.html",
-    "date": "2026-11-24"
    }
   ],
   "mejlis.iradgov.org": [
@@ -1841,23 +1940,6 @@
     "date": "2026-12-09"
    }
   ],
-  "talas.iradgov.org": [
-   {
-    "title": "6,100 families wait for city flats; the 495-flat Alma-Bak complex is private",
-    "url": "https://talasherald.com/news/2026-12-21-6-100-families-wait-for-city-flats-the-495-flat-alma-bak-complex-is-pr.html",
-    "date": "2026-12-21"
-   },
-   {
-    "title": "Ministry of Economy side wins civil service futsal title, beating Mejlis staff 4–2",
-    "url": "https://talasherald.com/news/2026-12-18-ministry-of-economy-side-wins-civil-service-futsal-title-beating-mejli.html",
-    "date": "2026-12-18"
-   },
-   {
-    "title": "Film festival plans Old City courtyards for 2027; no budget or venue list yet",
-    "url": "https://talasherald.com/news/2026-12-01-film-festival-plans-old-city-courtyards-for-2027-no-budget-or-venue-li.html",
-    "date": "2026-12-01"
-   }
-  ],
   "rh.health.iradgov.org": [
    {
     "title": "Publish the heart lab's price before the first stent",
@@ -1981,68 +2063,6 @@
     "title": "Bishkek and Tashkent prosecutors swap cyber expertise; Irad's directorate has no such channel",
     "url": "https://talasherald.com/news/2026-11-12-bishkek-and-tashkent-prosecutors-swap-cyber-expertise-irad-s-directora.html",
     "date": "2026-11-12"
-   }
-  ],
-  "customs.iradgov.org": [
-   {
-    "title": "Chamber asks if Irad should go to Bishkek forum; no budget, date or stand size",
-    "url": "https://talasherald.com/news/2026-12-16-chamber-asks-if-irad-should-go-to-bishkek-forum-no-budget-date-or-stan.html",
-    "date": "2026-12-16"
-   },
-   {
-    "title": "Truckers: 9-hour waits at Chu Gate, loads opened twice; Customs to report in January",
-    "url": "https://talasherald.com/news/2026-12-14-truckers-9-hour-waits-at-chu-gate-loads-opened-twice-customs-to-report.html",
-    "date": "2026-12-14"
-   },
-   {
-    "title": "Customs issues one-page guide for paused certificates; 14 consignments held in 2026",
-    "url": "https://talasherald.com/news/2026-12-14-customs-issues-one-page-guide-for-paused-certificates-14-consignments.html",
-    "date": "2026-12-14"
-   },
-   {
-    "title": "Customs finds opioids in 41 postal packets this year, against 27 in 2025",
-    "url": "https://talasherald.com/news/2026-12-12-customs-finds-opioids-in-41-postal-packets-this-year-against-27-in-202.html",
-    "date": "2026-12-12"
-   },
-   {
-    "title": "Traders say Chinese parcels at 41.65 som a kilo are undercutting bazaar suppliers",
-    "url": "https://talasherald.com/news/2026-12-10-traders-say-chinese-parcels-at-41-65-som-a-kilo-are-undercutting-bazaa.html",
-    "date": "2026-12-10"
-   },
-   {
-    "title": "Customs hosts China trade office; no figures given, nothing signed",
-    "url": "https://talasherald.com/news/2026-12-10-customs-hosts-china-trade-office-no-figures-given-nothing-signed.html",
-    "date": "2026-12-10"
-   },
-   {
-    "title": "Cement output up 24% to 468,000 t; no new kiln line planned for 2027",
-    "url": "https://talasherald.com/news/2026-12-09-cement-output-up-24-to-468-000-t-no-new-kiln-line-planned-for-2027.html",
-    "date": "2026-12-09"
-   },
-   {
-    "title": "Customs expects 4.7bn som, 200m above plan; hauliers pay in queues",
-    "url": "https://talasherald.com/news/2026-11-30-customs-expects-4-7bn-som-200m-above-plan-hauliers-pay-in-queues.html",
-    "date": "2026-11-30"
-   },
-   {
-    "title": "Bishkek links haulage e-permits with six countries; Irad's lorries, on Kyrgyz paper, have none",
-    "url": "https://talasherald.com/news/2026-11-12-bishkek-links-haulage-e-permits-with-six-countries-irad-s-lorries-on-k.html",
-    "date": "2026-11-12"
-   },
-   {
-    "title": "Kazakh-Chinese driverless truck trials leave Irad's hauliers outside the planning",
-    "url": "https://talasherald.com/news/2026-10-28-kazakh-chinese-driverless-truck-trials-leave-irad-s-hauliers-outside-t.html",
-    "date": "2026-10-28"
-   },
-   {
-    "title": "Customs roadmap with Kazakhstan puts scanner costs on ISEZ budget and carriers",
-    "url": "https://talasherald.com/news/2026-10-13-customs-roadmap-with-kazakhstan-puts-scanner-costs-on-isez-budget-and.html",
-    "date": "2026-10-13"
-   },
-   {
-    "title": "Ministry proposes halting potato imports until March as harvest outruns demand",
-    "url": "https://talasherald.com/news/2026-10-05-ministry-proposes-halting-potato-imports-until-march-as-harvest.html",
-    "date": "2026-10-05"
    }
   ],
   "gidromet.iradgov.org": [
