@@ -1,0 +1,56 @@
+{
+  "slug": "2027-01-01-railway-pencils-in-48-container-trains-for-2027-up-from-19-no-cost-or",
+  "kind": "story",
+  "headline": "Railway pencils in 48 container trains for 2027, up from 19; no cost or crane order",
+  "dek": "Irad Temir Jolu names the Nurzhan depot yard and the frontier exchange, where wagons waited 31 hours in November, as the limits.",
+  "dateline": "NURZHAN",
+  "section": "Business",
+  "byline": "Olga Fedorenko",
+  "tags": [
+    "Irad Temir Jolu",
+    "Nurzhan",
+    "container trains",
+    "Trans-Chuy",
+    "Chu Gate",
+    "freight"
+  ],
+  "paragraphs": [
+    "Irad Temir Jolu plans to run about 48 container block trains through the Nurzhan rail border station in 2027, against 19 this year, according to the railway's year-end freight note of 29 December. The note gives no cost, no operator and no date for handling containers at the Nurzhan Rail Freight Depot.",
+    "The increase is 29 trains. At 48 a year the railway would run roughly one container train a week; 19 was closer to one every nineteen days. The figure sits inside the 6.5 million tonnes of freight the railway has already announced for 2027, which the note leaves unchanged. IradOne reported that total on Saturday 26 December, and the government said in a statement the same day that the plan stands at 6.5 million tonnes.",
+    "Container trains are a small part of that tonnage, but hauliers follow them closely. A box that crosses on a wagon is a box that does not queue in the lorry lane at the Chu Gate crossing.",
+    "Erkinbek Nuraliev, the railway's spokesman, said the limits on container traffic are the two already named in the freight plan: the depot yard in Nurzhan and the frontier exchange. At the exchange, wagons spent an average of 31 hours in November 2026. The Nurzhan rail border station swaps trains with the Kazakh side round the clock; the Talas North Terminal does so only from 08:00 to 20:00, so the Nurzhan station is where any extra container trains would cross.",
+    "The cranes are the next question. The Trans-Chuy bonded terminal on siding No. 14 at the depot has a gantry crane fitted for tonne-size bags. Ilyas Sarsenbayev, executive director of Trans-Chuy Freight & Logistics, said container lifting gear there is \"being looked at\". He confirmed that no order has been placed. The railway's note does not say who would pay for lifting gear, whether the railway, a terminal operator or the shippers.",
+    "Emilbek Ruslan uulu, head of the independent truckers' association, welcomed anything that thins the lorry lane but said rail has to do the whole job. \"Rail only helps if a box can be unloaded in Nurzhan within a day and cleared without a second trip to Chu Gate,\" he said. A second trip, he said, costs a driver a day's work and puts the lorry back in the queue it was meant to avoid.",
+    "Nothing in the note shows how many of the 48 trains would be loaded or empty, how many boxes each would carry, or what share of current lorry traffic they might replace. The railway's own figure for November is the best measure of the frontier exchange so far. If waits stay near 31 hours, a container train gains little on a lorry that clears Chu Gate in a day.",
+    "The railway has not said when it will publish a cost for yard works or a timetable for container handling. Hauliers who want to book space for the spring have no tariff to work from."
+  ],
+  "pull_quote": "Rail only helps if a box can be unloaded in Nurzhan within a day and cleared without a second trip to Chu Gate.",
+  "pull_quote_by": "Emilbek Ruslan uulu",
+  "people_quoted": [
+    {
+      "name": "Erkinbek Nuraliev",
+      "role": "Spokesman, Irad Temir Jolu",
+      "canon": true
+    },
+    {
+      "name": "Ilyas Sarsenbayev",
+      "role": "Executive director, Trans-Chuy Freight & Logistics",
+      "canon": true
+    },
+    {
+      "name": "Emilbek Ruslan uulu",
+      "role": "Head, independent truckers' association",
+      "canon": true
+    }
+  ],
+  "image": "photos/freight-yard.jpg",
+  "published": "2027-01-01T05:32+06:00",
+  "cites": [
+    {
+      "paper": "IradOne",
+      "headline": "Railway Plans 6.5 Million Tonnes of Freight in 2027, Up 12% on This Year",
+      "url": "https://iradone.com/news/2026-12-26-railway-plans-6-5-million-tonnes-of-freight-in-2027-up-12-on-this-year.html",
+      "date": "2026-12-26"
+    }
+  ]
+}
