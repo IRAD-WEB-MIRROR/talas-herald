@@ -1,0 +1,172 @@
+{
+  "date": "2027-01-02",
+  "animal": "Sheep",
+  "ir": "koy",
+  "title": "The sheep keeps the stove, and shares the bread",
+  "byline": "Anara Sooronbay",
+  "paragraphs": [
+    "The city calendar turned on Friday, so by the newspaper we are now in *koy jyly*, the Year of the Sheep. My grandmother in Kara-Buura would have told you not to be hasty: the year belongs to the spring, and until the first thaw she went on calling it the horse's. But the children in the city have their new calendars on the wall, and I am too old to argue with a calendar.",
+    "The sheep is the kindest animal in the *müchöl*, and the most ordinary. Kind, peaceable, generous, homebound: that is the whole list, and my grandmother thought it a fine one. Other years are born to ride out. The sheep is born to be at home when the rider returns, with the stove lit and the kettle hot. When a child in our village was gentle and slow to quarrel, she said, \"That one has the fold in her.\" When a man could not pass a guest's door without pressing bread into his hands, she said the same.",
+    "People are sometimes rude about sheep. They say a sheep follows whoever walks in front. My grandmother answered that a flock which follows well gets home before dark, and a flock that does not is in the snow. She also said that a sheep's kindness is not softness. Anyone who has tried to move an ewe that has decided to stay where she is knows this.",
+    "It is midwinter, and the headlines this week keep urging us to count before we promise. The sheep year understands that. A good housewife counts her sacks, her hay and her firewood at dusk, and only afterwards does she say yes to the neighbour who asks for a loan of flour. It is no insult to her generosity to know what is in the shed first. Generosity that has counted can go on all winter.",
+    "A word for the families of the sheep. Those born in 2015 are twelve this year, and twelve is the first hard *müchöl* age. Our grandmothers would give away a coat or a scarf to a cousin and ask the priest's blessing. Nothing is forecast in this. It is only a reason to mend what is worn and to be extra gentle with the twelve-year-old at the table. Now to the twelve years, and a line of advice for each. Use it the way you use a saying, not a weather report."
+  ],
+  "years": [
+    {
+      "animal": "Mouse",
+      "ir": "chychkan",
+      "born": [
+        1960,
+        1972,
+        1984,
+        1996,
+        2008,
+        2020
+      ],
+      "text": "Be the first to clear your neighbour's step of snow, and not only because you saw the chance before anyone else. Thrift is a virtue, but this week keep some for sharing."
+    },
+    {
+      "animal": "Cow",
+      "ir": "uy",
+      "born": [
+        1961,
+        1973,
+        1985,
+        1997,
+        2009,
+        2021
+      ],
+      "text": "Finish the slow job you started before the holidays, and do it at your own pace. If someone owes you an apology, try letting it go before it goes stale."
+    },
+    {
+      "animal": "Tiger",
+      "ir": "jolbors",
+      "born": [
+        1962,
+        1974,
+        1986,
+        1998,
+        2010,
+        2022
+      ],
+      "text": "Count to ten before the kettle lid rattles, and count again before you answer your brother-in-law. A leader can afford to be the quiet one at the table."
+    },
+    {
+      "animal": "Hare",
+      "ir": "koyon",
+      "born": [
+        1963,
+        1975,
+        1987,
+        1999,
+        2011,
+        2023
+      ],
+      "text": "Put a second blanket on someone else's bed before your own. A careful home is one where the guest is warm first."
+    },
+    {
+      "animal": "Fish",
+      "ir": "balyk",
+      "born": [
+        1964,
+        1976,
+        1988,
+        2000,
+        2012,
+        2024
+      ],
+      "text": "Keep your counsel, as you always do, but this week let a friend know that the door is open. Calm water is better for having a visitor now and then."
+    },
+    {
+      "animal": "Snake",
+      "ir": "jylan",
+      "born": [
+        1965,
+        1977,
+        1989,
+        2001,
+        2013,
+        2025
+      ],
+      "text": "There is no need to be clever with the person who only wants a straight answer. Wait out the frost, and then say plainly what you mean."
+    },
+    {
+      "animal": "Horse",
+      "ir": "jylky",
+      "born": [
+        1966,
+        1978,
+        1990,
+        2002,
+        2014,
+        2026
+      ],
+      "text": "You have just finished the year named for you, so sit down by the stove for an evening and let someone else choose the road. Call your mother before the next journey."
+    },
+    {
+      "animal": "Sheep",
+      "ir": "koy",
+      "born": [
+        1967,
+        1979,
+        1991,
+        2003,
+        2015,
+        2027
+      ],
+      "text": "This is your year, so go easy on yourself as well as on everyone else. Share the bread, but count the flour first, and do not let the flock lead you past your own door."
+    },
+    {
+      "animal": "Monkey",
+      "ir": "mechin",
+      "born": [
+        1956,
+        1968,
+        1980,
+        1992,
+        2004,
+        2016
+      ],
+      "text": "Fix the hinge, the latch or the stovepipe that you have been meaning to mend since autumn. Your hands are quicker than your patience, so leave time for the second coat."
+    },
+    {
+      "animal": "Hen",
+      "ir": "took",
+      "born": [
+        1957,
+        1969,
+        1981,
+        1993,
+        2005,
+        2017
+      ],
+      "text": "Rise early and put the house in order, and then leave the rest of the family to sleep. Not every thought needs to be said before breakfast."
+    },
+    {
+      "animal": "Dog",
+      "ir": "it",
+      "born": [
+        1958,
+        1970,
+        1982,
+        1994,
+        2006,
+        2018
+      ],
+      "text": "Guard the gate, but open it to the neighbour with cold hands. Tell the truth gently this week, and it will be heard."
+    },
+    {
+      "animal": "Pig",
+      "ir": "donguz",
+      "born": [
+        1959,
+        1971,
+        1983,
+        1995,
+        2007,
+        2019
+      ],
+      "text": "Carry a full pot to someone who is alone this winter, and stay long enough to eat with them. Easy-going is a good thing, as long as you still turn up on time."
+    }
+  ]
+}
